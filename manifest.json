@@ -1,12 +1,12 @@
 {
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-  "id": "dontstealmyswag.HimmelsteinWalkTest",
+  "id": "dontstealmyswag.HimmelsteinFreeRoam",
   "name": "Himmelstein Free-roam",
   "description": "Removes Himmelstein forced-sniping restrictions and moves the default HeroSpawn to the supplied free-roam location.",
   "authors": [
     "dontstealmyswag"
   ],
-  "frameworkVersion": "2.33.45",
+  "frameworkVersion": "2.33.46",
   "version": "0.2.0",
   "contentFolders": [
     "content"
