@@ -1,0 +1,37 @@
+{
+	"tempHash": "00526DD63BDB30CF",
+	"tbluHash": "007F4CE64FE76ACC",
+	"patch": [
+		{ "RemoveEntityByID": "d1486e31d8932018" },
+		{ "RemoveEntityByID": "2eab8d2b157539ba" },
+		{ "RemoveEntityByID": "aad824fc438d2d2d" },
+		{ "RemoveEntityByID": "43d6af4e084a051f" },
+		{ "RemoveEntityByID": "f73b0d209568737b" },
+		{ "RemoveEntityByID": "866c7172c4be8f30" },
+		{ "RemoveEntityByID": "5689f42cdb700251" },
+		{ "RemoveEntityByID": "e9c10093cd5d682d" },
+		{ "RemoveEntityByID": "e109da981a1e92be" },
+		{ "RemoveEntityByID": "b2d9c67f9375164e" },
+		{ "RemoveEntityByID": "9b9615a7486035f5" },
+		{ "RemoveEntityByID": "acbcc536e29a4fc7" },
+		{ "RemoveEntityByID": "df356c431c241c97" },
+		{ "RemoveEntityByID": "597e8437ecfec979" },
+		{ "RemoveEntityByID": "bdbabcaaa2f790f1" },
+		{ "RemoveEntityByID": "7501f3ba3b02dea5" },
+		{ "RemoveEntityByID": "4d39c0e00ef6e79a" },
+		{ "RemoveEntityByID": "0a10486c7ec1eafa" },
+		{ "RemoveEntityByID": "159c36fa3c393df1" },
+		{ "RemoveEntityByID": "97b4d9c60e7fe4b5" },
+		{ "RemoveEntityByID": "95a8664f52b613a3" },
+		{ "RemoveEntityByID": "289a040967f635fc" },
+		{ "RemoveEntityByID": "5eb0e27dac36ef8b" },
+		{ "RemoveEntityByID": "949aa473528f648a" },
+		{
+			"SubEntityOperation": [
+				"f5ad447b5424ce32",
+				{ "RemoveAllEventConnectionsForEvent": "OnFalse" }
+			]
+		}
+	],
+	"patchVersion": 6
+}
