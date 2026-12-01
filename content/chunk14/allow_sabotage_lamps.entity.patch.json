@@ -1,0 +1,327 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"efcdffbf7f07b5c7",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"efcdffbf7f07b5c7",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"0f3dc7ac54e4bd05",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"0f3dc7ac54e4bd05",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"900c40a940792256",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"900c40a940792256",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"64fb8c7f953bce87",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"64fb8c7f953bce87",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"62172b11243d6435",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"62172b11243d6435",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"e6bfebb35b4674e6",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"e6bfebb35b4674e6",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f4d1c7b54b842d1c",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f4d1c7b54b842d1c",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"2568a7458797c28d",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"2568a7458797c28d",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3b376066d504f378",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3b376066d504f378",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"ae07d977633d931b",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"ae07d977633d931b",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f2e814a42e093460",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f2e814a42e093460",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3360441d22a47ddd",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3360441d22a47ddd",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3d9460c99def96ba",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3d9460c99def96ba",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"a9e27019cae6b705",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"a9e27019cae6b705",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"9d83908785c062e5",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"9d83908785c062e5",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"80867b195af93527",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"80867b195af93527",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"18305cb2533a74f6",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"18305cb2533a74f6",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c5ef74cb48c31ce1",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c5ef74cb48c31ce1",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"1f4828f8881e36e0",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"1f4828f8881e36e0",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8b0acae1d21ba63c",
+				{
+					"SetFactory": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8b0acae1d21ba63c",
+				{
+					"SetBlueprint": "[assembly:/_pro/design/setpieces/unique/setpiece_skunk_unique.template?/setpiece_skunk_trap_electric_gardenlamp.entitytemplate].pc_entityblueprint"
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
