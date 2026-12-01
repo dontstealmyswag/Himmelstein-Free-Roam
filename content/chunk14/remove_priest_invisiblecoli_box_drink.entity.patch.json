@@ -1,0 +1,25 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{ "RemoveEntityByID": "b3ecc0e02aa4eb07" },
+		{
+			"SubEntityOperation": [
+				"8829b956347df058",
+				{ "RemoveAllEventConnectionsForEvent": "OnActorPickup" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8829b956347df058",
+				{
+					"RemoveAllEventConnectionsForTrigger": [
+						"OnItemDestroyed",
+						"SetInPhysicsWorld"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
