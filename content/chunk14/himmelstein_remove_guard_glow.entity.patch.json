@@ -1,0 +1,163 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"2fbeac552e0cf4ec",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c1c8e05e3840dd19",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"79a69595aed0b90e",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"79a69595aed0b90e",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.0,
+								"y": 0.0,
+								"z": 107.36729075646733
+							},
+							"position": {
+								"x": -36.401161193847656,
+								"y": -41.43146133422851,
+								"z": -11.999990463256836
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8ae38cdfb06920dc",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3b8a642da74a321b",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3b8a642da74a321b",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.0,
+								"y": 0.0,
+								"z": 1.6077728087013659e-7
+							},
+							"position": {
+								"x": -3.3176050351357844e-7,
+								"y": -1.589239957411337e-7,
+								"z": 0.0
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"95a82d052bf1bd16",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"9d8a6f91c309d50b",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"50f32c75a8040ba1",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"a1f3595ccb245010",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"400dd9dcec15bf02",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"eda160210d5ac627",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"eda160210d5ac627",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.0,
+								"y": 0.0,
+								"z": 101.41605119137628
+							},
+							"position": {
+								"x": -19.4058895111084,
+								"y": -7.587400913238525,
+								"z": -13.87106990814209
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"913ce878017fe73e",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"782598c8ce801df1",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"819514f9c166d1af",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f9ee1a62205c2f1c",
+				{ "RemovePropertyByName": "m_eGlowOverride" }
+			]
+		}
+	],
+	"patchVersion": 6
+}
