@@ -1,0 +1,24 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"ce3d6373f20124c9",
+				{ "SetName": "ItemKey_Poisonable_ChampagneGlass" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"ce3d6373f20124c9",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_RepositoryId",
+						"value": "3b65524a-0b68-4d17-841b-221c1e637560"
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
