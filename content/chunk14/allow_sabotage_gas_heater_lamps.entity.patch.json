@@ -20,17 +20,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"b605d20605da289e",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"934478cdae78c2ae",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -42,17 +31,6 @@
 				"934478cdae78c2ae",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"934478cdae78c2ae",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -74,17 +52,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"10faff585975786d",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"b87ec9ae6403c37e",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -96,17 +63,6 @@
 				"b87ec9ae6403c37e",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"b87ec9ae6403c37e",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -128,17 +84,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"56f649e25d9c2dbf",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"8ba51a4968678b87",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -150,17 +95,6 @@
 				"8ba51a4968678b87",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"8ba51a4968678b87",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -182,17 +116,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"d1d79159ab23e3a7",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"984a77f3d41c815d",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -204,17 +127,6 @@
 				"984a77f3d41c815d",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"984a77f3d41c815d",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -236,17 +148,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"737063fd330c1a6e",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"bd0bbebc9fe75f24",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -258,17 +159,6 @@
 				"bd0bbebc9fe75f24",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"bd0bbebc9fe75f24",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -290,17 +180,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"db5d53235f2dce7a",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"16e5f82fb6192c11",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -317,17 +196,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"16e5f82fb6192c11",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"288742c22dc8c94b",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -339,17 +207,6 @@
 				"288742c22dc8c94b",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"288742c22dc8c94b",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -393,17 +250,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"09878bd99353f0bd",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"5940d590da362c09",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -415,17 +261,6 @@
 				"5940d590da362c09",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"5940d590da362c09",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -447,17 +282,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"577a4df729ae8f67",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"3e98648f56502af5",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -474,17 +298,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"3e98648f56502af5",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"166325a5bbad9aeb",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -496,17 +309,6 @@
 				"166325a5bbad9aeb",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"166325a5bbad9aeb",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -550,17 +352,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"fb1462d5cfda2a3d",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"e1c844b81aad5298",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -572,17 +363,6 @@
 				"e1c844b81aad5298",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"e1c844b81aad5298",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -604,17 +384,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"1d7367c44a070abd",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"51c922dd79969bb5",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -626,17 +395,6 @@
 				"51c922dd79969bb5",
 				{
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"51c922dd79969bb5",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
 				}
 			]
 		},
@@ -658,17 +416,6 @@
 		},
 		{
 			"SubEntityOperation": [
-				"13d6a2385c820688",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
 				"87bdb2ea9dbd135c",
 				{
 					"SetFactory": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entitytype"
@@ -682,20 +429,6 @@
 					"SetBlueprint": "[assembly:/_pro/design/setpieces/setpieces_traps.template?/setpiece_trap_explosive_gasheaterlamp.entitytemplate].pc_entityblueprint"
 				}
 			]
-		},
-		{
-			"SubEntityOperation": [
-				"87bdb2ea9dbd135c",
-				{
-					"AddProperty": [
-						"m_bActionHasValidDisguise",
-						{ "type": "bool", "value": true }
-					]
-				}
-			]
-		},
-		{
-			"AddExternalScene": "[assembly:/_pro/scenes/missions/elegant/outfits_llama.brick].pc_entitytype"
 		}
 	],
 	"patchVersion": 6
