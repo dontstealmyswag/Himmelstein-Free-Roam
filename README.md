@@ -21,4 +21,3 @@ Removes force-sniping restriction and changes spawn location for agent 47
 - guests mingling (eating and drinking) around white tables
 - make kitchen functional, add more chefs, make meal to serve to guests
 - add security cameras, security room, and extra guards 
-- 
