@@ -1,0 +1,247 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"eda160210d5ac627",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"eda160210d5ac627",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f9ee1a62205c2f1c",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"f9ee1a62205c2f1c",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"913ce878017fe73e",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"913ce878017fe73e",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"819514f9c166d1af",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"819514f9c166d1af",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"782598c8ce801df1",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"782598c8ce801df1",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"79a69595aed0b90e",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"79a69595aed0b90e",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8ae38cdfb06920dc",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8ae38cdfb06920dc",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3b8a642da74a321b",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3b8a642da74a321b",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"9d8a6f91c309d50b",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"9d8a6f91c309d50b",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"a1f3595ccb245010",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"a1f3595ccb245010",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"50f32c75a8040ba1",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"50f32c75a8040ba1",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"95a82d052bf1bd16",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"95a82d052bf1bd16",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"2fbeac552e0cf4ec",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"2fbeac552e0cf4ec",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c1c8e05e3840dd19",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c1c8e05e3840dd19",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"400dd9dcec15bf02",
+				{
+					"RemovePropertyByName": "m_pCompiledBehaviorTree"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"400dd9dcec15bf02",
+				{
+					"RemovePropertyByName": "m_eGlowOverride"
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

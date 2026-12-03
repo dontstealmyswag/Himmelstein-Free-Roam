@@ -1,0 +1,10 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"RemoveExternalScene": "[assembly:/_pro/scenes/bricks/ui_sniper.brick].pc_entitytype"
+		}
+	],
+	"patchVersion": 6
+}
