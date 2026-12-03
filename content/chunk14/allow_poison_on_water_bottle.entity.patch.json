@@ -1,0 +1,24 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"eedd6a9a7e5ad30f",
+				{ "SetName": "Poisonable_Water Bottle" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"eedd6a9a7e5ad30f",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_RepositoryId",
+						"value": "e1f1be10-ace7-43d6-a673-2314e3403a2e"
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
