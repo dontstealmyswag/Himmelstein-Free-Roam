@@ -1,0 +1,24 @@
+{
+	"tempHash": "00509CF8C1BBC557",
+	"tbluHash": "00F8274403D36DB8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"44394bd9f10eed45",
+				{ "SetName": "Poisonable_VodkaGlass" }
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"44394bd9f10eed45",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_RepositoryId",
+						"value": "a42a9432-8af3-4702-abc3-17b88a3cb5b7"
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
