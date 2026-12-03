@@ -1,0 +1,115 @@
+{
+  "tempHash": "0023E5AA617F1EE5",
+  "tbluHash": "00004644512A9ED8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "d86c2aa1d48d7a52",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_eOutfitAICategory",
+            "value": "OAC_Gardner"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "d86c2aa1d48d7a52",
+        {
+          "AddProperty": [
+            "m_eOutfitType",
+            {
+              "type": "EOutfitType",
+              "value": "eOT_Worker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "fed894669c50165c",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_eOutfitAICategory",
+            "value": "OAC_Staff"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "fed894669c50165c",
+        {
+          "AddProperty": [
+            "m_eOutfitType",
+            {
+              "type": "EOutfitType",
+              "value": "eOT_Worker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "baff23bff1a318fd",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_eOutfitAICategory",
+            "value": "OAC_Staff"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "baff23bff1a318fd",
+        {
+          "AddProperty": [
+            "m_eOutfitType",
+            {
+              "type": "EOutfitType",
+              "value": "eOT_Worker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "cd5b4f58390b6a9c",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_eOutfitAICategory",
+            "value": "OAC_Chef"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "00d9501fa16bc49a",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_eOutfitAICategory",
+            "value": "OAC_Staff"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "0c8529ed296f5488",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_eOutfitType",
+            "value": "eOT_Guard"
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
