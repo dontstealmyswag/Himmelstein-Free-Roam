@@ -1,14 +1,89 @@
+
 {
-  "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-  "id": "dontstealmyswag.HimmelsteinFreeRoam",
-  "name": "Himmelstein Free-roam",
-  "description": "Removes Himmelstein forced-sniping restrictions and moves the default HeroSpawn to the supplied free-roam location.",
-  "authors": [
-    "dontstealmyswag"
-  ],
-  "frameworkVersion": "2.33.46",
-  "version": "0.2.0",
-  "contentFolders": [
-    "content"
-  ]
+    "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
+    "id": "dontstealmyswag.HimmelsteinFreeRoam",
+    "name": "Himmelstein Free-roam",
+    "description": "Removes Himmelstein forced-sniping restrictions and moves the default HeroSpawn to the supplied free-roam location.",
+    "authors": [
+        "dontstealmyswag"
+    ],
+    "frameworkVersion": "2.33.46",
+    "version": "0.2.0",
+    "contentFolders": [
+        "content"
+    ],
+    "dependencies": [
+        {
+            "runtimeID": "005DCD11A1898C06",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00F9CB6A54A25832",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00DA4EE6AD35A5DB",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "007618601830CB8F",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00A5EC5F8B1A09A5",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "007B60F06A0E3083",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00DF35DD15C9B603",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00803992B59BB025",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "004CE9AEA788A06F",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00944283133C75BB",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00D53A9E3D85F961",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00F598403A03B6AF",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00988F245F2559EC",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00B43D1BAD46E8BF",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00526013E1A913B2",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "0071A8410EC581FC",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "004113A96B0E2DCF",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00C18852D423C537",
+            "toChunk": 14
+        }
+    ]
 }

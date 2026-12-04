@@ -1,0 +1,18 @@
+{
+  "tempHash": "0023E5AA617F1EE5",
+  "tbluHash": "00004644512A9ED8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "0c8529ed296f5488",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_bHeroDisguiseAvailable",
+            "value": true
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

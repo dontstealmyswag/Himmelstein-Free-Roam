@@ -1,0 +1,41 @@
+{
+  "tempHash": "00EDCD1CC1DFF2C2",
+  "tbluHash": "008D1C4C5C7E3897",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "fa0af44717a15190",
+        {
+          "AddProperty": [
+            "m_Outfit",
+            {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/_pro/characters/templates/skunk/char_skunk_workers.template?/outfit_skunk_worker_gardener_m_heroa_v0.entitytemplate].pc_entitytemplate",
+                "flag": "9F"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "26981488ff282c2d",
+        {
+          "AddProperty": [
+            "m_Outfit",
+            {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/_pro/characters/templates/skunk/char_skunk_workers.template?/outfit_skunk_worker_gardener_m_nude_v0.entitytemplate].pc_entitytemplate",
+                "flag": "9F"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
