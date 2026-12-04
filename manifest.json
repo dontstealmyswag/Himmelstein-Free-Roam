@@ -1,4 +1,3 @@
-
 {
     "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
     "id": "dontstealmyswag.HimmelsteinFreeRoam",
@@ -93,5 +92,8 @@
             "runtimeID": "006534A6A48DD952",
             "toChunk": 14
         }
+    ],
+    "peacockPlugins": [
+        "HimmelsteinMissionOverride.plugin.js"
     ]
 }
