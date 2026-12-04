@@ -1,0 +1,110 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "AddEntity": [
+        "a3f4cf5868d6b262",
+        {
+          "parent": "73f4cf5868d6b261",
+          "name": "Puke spots",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a3f4cf5868d6b263",
+        {
+          "parent": "a3f4cf5868d6b262",
+          "name": "SetPiece_Container_Items_Street_Bin_A_00",
+          "factory": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_items_street_bin_a.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_items_street_bin_a.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 90
+                },
+                "position": {
+                  "x": -19.0651,
+                  "y": 20.2148,
+                  "z": -14
+                }
+              }
+            },
+            "m_sId": {
+              "type": "ZGuid",
+              "value": "dfd93d8e-8505-4112-80fc-54e240598955"
+            },
+            "m_eRoomBehaviour": {
+              "type": "ZSpatialEntity.ERoomBehaviour",
+              "value": "ROOM_DYNAMIC"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a3f4cf5868d6b264",
+        {
+          "parent": "a3f4cf5868d6b262",
+          "name": "SetPiece_Container_Items_Street_Bin_A_01",
+          "factory": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_items_street_bin_a.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_items_street_bin_a.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": -29.0894,
+                  "y": -74.2086,
+                  "z": -11
+                }
+              }
+            },
+            "m_sId": {
+              "type": "ZGuid",
+              "value": "71ab9bab-da93-419b-a639-9f5fc7d8c922"
+            },
+            "m_eRoomBehaviour": {
+              "type": "ZSpatialEntity.ERoomBehaviour",
+              "value": "ROOM_DYNAMIC"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
