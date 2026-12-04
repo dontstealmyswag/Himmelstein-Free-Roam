@@ -1,0 +1,107 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "AddEntity": [
+        "feed1a6aa91c8aba",
+        {
+          "parent": "fffffffffffffffe",
+          "name": "HFR_Test_Exit_Sportscar",
+          "factory": "[assembly:/_pro/design/levelflow.template?/exit_pushbutton.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/levelflow.template?/exit_pushbutton.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 37.18584
+                },
+                "position": {
+                  "x": 18.8383,
+                  "y": 83.2476,
+                  "z": -15.66
+                }
+              }
+            },
+            "m_sId": {
+              "type": "ZGuid",
+              "value": "e7b9f47f-d44c-4dd1-9fde-15a079681727"
+            },
+            "Show3dExitSpatial": {
+              "type": "bool",
+              "value": true
+            },
+            "Manual_Exit_Trigger_Needed": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bCanBeOperatedFromAnyAngle": {
+              "type": "bool",
+              "value": true
+            },
+            "m_mTransforminteraction": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 0.07,
+                  "y": -0.82,
+                  "z": -0.34
+                }
+              }
+            },
+            "m_mTransformprompt": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 1.27
+                }
+              }
+            },
+            "m_mTransformexiticon": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 1.62
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe"
+            }
+          },
+          "events": {
+            "Exit": {
+              "Trigger": [
+                "feed1a6aa91c8aba"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
