@@ -1,0 +1,18 @@
+{
+	"tempHash": "00526DD63BDB30CF",
+	"tbluHash": "007F4CE64FE76ACC",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"37af9fd7a9b26938",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_bIsInvincible",
+						"value": false
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
