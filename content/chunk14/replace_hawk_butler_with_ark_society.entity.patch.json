@@ -1,0 +1,29 @@
+{
+    "tempHash": "00509CF8C1BBC557",
+    "tbluHash": "00F8274403D36DB8",
+    "patch": [
+        {
+            "SubEntityOperation": [
+                "7805f89bf445eb7a",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_OutfitRepositoryID",
+                        "value": "e9a9b20d-93de-48b7-8840-73411bace252"
+                    }
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "4498e30b81f526c7",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_RepositoryId",
+                        "value": "e9a9b20d-93de-48b7-8840-73411bace252"
+                    }
+                }
+            ]
+        }
+    ],
+    "patchVersion": 6
+}

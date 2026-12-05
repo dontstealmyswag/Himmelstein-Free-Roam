@@ -1,0 +1,68 @@
+{
+    "tempHash": "00509CF8C1BBC557",
+    "tbluHash": "00F8274403D36DB8",
+    "patch": [
+        {
+            "AddExternalScene": "[assembly:/_pro/scenes/missions/elegant/outfits_llama.brick].pc_entitytype"
+        },
+        {
+            "AddExternalScene": "[assembly:/_pro/scenes/missions/theark/outfits_theisland.brick].pc_entitytype"
+        },
+        {
+            "SubEntityOperation": [
+                "5fc368dfbdb0cf7c",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_OutfitRepositoryID",
+                        "value": "8d105591-dfbe-46aa-8520-f00f986b57e2"
+                    }
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "c3e7bd0b522a786a",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_RepositoryId",
+                        "value": "8d105591-dfbe-46aa-8520-f00f986b57e2"
+                    }
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "8e219203fea2f5a4",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_OutfitRepositoryID",
+                        "value": "e4aeb186-bedd-41a1-b4c0-bb9c49bc7982"
+                    }
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "571b91f46e67152c",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_RepositoryId",
+                        "value": "e4aeb186-bedd-41a1-b4c0-bb9c49bc7982"
+                    }
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "8e219203fea2f5a4",
+                {
+                    "SetPropertyValue": {
+                        "property_name": "m_nOutfitVariation",
+                        "value": 1
+                    }
+                }
+            ]
+        }
+    ],
+    "patchVersion": 6
+}
