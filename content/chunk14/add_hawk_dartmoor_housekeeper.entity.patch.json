@@ -1,0 +1,248 @@
+{
+    "tempHash": "00509CF8C1BBC557",
+    "tbluHash": "00F8274403D36DB8",
+    "patch": [
+        {
+            "AddExternalScene": "[assembly:/_pro/scenes/missions/ancestral/outfits_bulldog.brick].pc_entitytype"
+        },
+        {
+            "AddEntity": [
+                "0c8f3f786b0cce12",
+                {
+                    "parent": "582b8b1ca34653d9",
+                    "name": "Housekeeper - Jane Moss",
+                    "factory": "[modules:/zentity.class].pc_entitytype",
+                    "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "AddEntity": [
+                "1daa5fa89868b751",
+                {
+                    "parent": "0c8f3f786b0cce12",
+                    "name": "CHAR_Ancestral_Worker_MansionStaff_F_PRO176207",
+                    "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+                    "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+                    "properties": {
+                        "m_mTransform": {
+                            "type": "SMatrix43",
+                            "value": {
+                                "rotation": {
+                                    "x": -0.0,
+                                    "y": 0.0,
+                                    "z": -0.0
+                                },
+                                "position": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            }
+                        },
+                        "RepositoryId": {
+                            "type": "ZGuid",
+                            "value": "86999ae0-efac-4107-8608-ee4094e2c7d6"
+                        },
+                        "m_OutfitRepositoryID": {
+                            "type": "ZGuid",
+                            "value": "f79fdc63-5f69-46c1-ad35-cee97bb8c250"
+                        },
+                        "m_nOutfitVariation": {
+                            "type": "int32",
+                            "value": 0
+                        },
+                        "m_sActorName": {
+                            "type": "ZString",
+                            "value": "Jane Moss"
+                        },
+                        "m_eidParent": {
+                            "type": "SEntityTemplateReference",
+                            "value": "735fa95149d16d11",
+                            "postInit": true
+                        }
+                    },
+                    "subsets": {
+                        "AudioEmitters": [
+                            "fffffffffffffffe"
+                        ],
+                        "Replicable": [
+                            "fffffffffffffffe"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "AddEntity": [
+                "ad841c3bf8c57a58",
+                {
+                    "parent": "0c8f3f786b0cce12",
+                    "name": "Standing",
+                    "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+                    "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+                    "properties": {
+                        "m_aRoles": {
+                            "type": "TArray<SEntityTemplateReference>",
+                            "value": [
+                                "f92afb23dbb01c56"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "AddEntity": [
+                "10c0c7184ed6ed6a",
+                {
+                    "parent": "ad841c3bf8c57a58",
+                    "name": "DramaSituationProxy",
+                    "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+                    "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+                    "properties": {
+                        "m_rOriginalDrama": {
+                            "type": "SEntityTemplateReference",
+                            "value": "ad841c3bf8c57a58",
+                            "postInit": true
+                        }
+                    },
+                    "events": {
+                        "OnStart": {
+                            "Start": [
+                                "735fa95149d16d11"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "AddEntity": [
+                "f92afb23dbb01c56",
+                {
+                    "parent": "ad841c3bf8c57a58",
+                    "name": "Staff",
+                    "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+                    "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+                    "properties": {
+                        "m_rActorProvider": {
+                            "type": "SEntityTemplateReference",
+                            "value": "1daa5fa89868b751",
+                            "postInit": true
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "AddEntity": [
+                "735fa95149d16d11",
+                {
+                    "parent": "ad841c3bf8c57a58",
+                    "name": "Act_FR_Stand_Dusting_120CM",
+                    "factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_dusting_120cm.entitytemplate].pc_entitytype",
+                    "blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_dusting_120cm.entitytemplate].pc_entityblueprint",
+                    "properties": {
+                        "m_mTransform": {
+                            "type": "SMatrix43",
+                            "value": {
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": -90
+                                },
+                                "position": {
+                                    "x": 62.65,
+                                    "y": -20.65,
+                                    "z": -1.0
+                                }
+                            }
+                        },
+                        "m_fActTimeout": {
+                            "type": "float32",
+                            "value": 10.0
+                        },
+                        "m_pActor": {
+                            "type": "SEntityTemplateReference",
+                            "value": "f92afb23dbb01c56",
+                            "postInit": true
+                        },
+                        "m_eidParent": {
+                            "type": "SEntityTemplateReference",
+                            "value": "fffffffffffffffe",
+                            "postInit": true
+                        }
+                    },
+                    "events": {
+                        "OnActTimeout": {
+                            "Start": [
+                                "1ddb95bb0eb43901"
+                            ]
+                        }
+                    },
+                    "subsets": {
+                        "Replicable": [
+                            "fffffffffffffffe"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "AddEntity": [
+                "1ddb95bb0eb43901",
+                {
+                    "parent": "ad841c3bf8c57a58",
+                    "name": "Act_FR_Stand_Dusting_120CM_01",
+                    "factory": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_dusting_120cm.entitytemplate].pc_entitytype",
+                    "blueprint": "[assembly:/_pro/design/actor/world/acts_generic/fr/001_fr_stand.template?/act_fr_stand_dusting_120cm.entitytemplate].pc_entityblueprint",
+                    "properties": {
+                        "m_mTransform": {
+                            "type": "SMatrix43",
+                            "value": {
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": -90
+                                },
+                                "position": {
+                                    "x": 62.65,
+                                    "y": -22.4,
+                                    "z": -1.0
+                                }
+                            }
+                        },
+                        "m_fActTimeout": {
+                            "type": "float32",
+                            "value": 12.0
+                        },
+                        "m_pActor": {
+                            "type": "SEntityTemplateReference",
+                            "value": "f92afb23dbb01c56",
+                            "postInit": true
+                        },
+                        "m_eidParent": {
+                            "type": "SEntityTemplateReference",
+                            "value": "fffffffffffffffe",
+                            "postInit": true
+                        }
+                    },
+                    "events": {
+                        "OnActTimeout": {
+                            "Done": [
+                                "10c0c7184ed6ed6a"
+                            ]
+                        }
+                    },
+                    "subsets": {
+                        "Replicable": [
+                            "fffffffffffffffe"
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "patchVersion": 6
+}
