@@ -1,0 +1,296 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "AddExternalScene": "[assembly:/_pro/scenes/missions/skunk/outfits_skunk.brick].pc_entitytype"
+    },
+    {
+      "SubEntityOperation": [
+        "eda160210d5ac627",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "f9ee1a62205c2f1c",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "913ce878017fe73e",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "819514f9c166d1af",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "782598c8ce801df1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "7edfb519-9d60-4cd9-b4f4-74dd64d622b9"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "782598c8ce801df1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "79a69595aed0b90e",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "7edfb519-9d60-4cd9-b4f4-74dd64d622b9"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "79a69595aed0b90e",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "8ae38cdfb06920dc",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "8ae38cdfb06920dc",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 4
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "3b8a642da74a321b",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "3b8a642da74a321b",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 5
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "9d8a6f91c309d50b",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "9d8a6f91c309d50b",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 6
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a1f3595ccb245010",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "078a5c70-737c-48b7-a190-b356438419b4"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a1f3595ccb245010",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 7
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "50f32c75a8040ba1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "7edfb519-9d60-4cd9-b4f4-74dd64d622b9"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "50f32c75a8040ba1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "95a82d052bf1bd16",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "7edfb519-9d60-4cd9-b4f4-74dd64d622b9"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "95a82d052bf1bd16",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2fbeac552e0cf4ec",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "b210be64-ea03-4983-aa0f-8d18882a23c7"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2fbeac552e0cf4ec",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c1c8e05e3840dd19",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "b210be64-ea03-4983-aa0f-8d18882a23c7"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c1c8e05e3840dd19",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "400dd9dcec15bf02",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_OutfitRepositoryID",
+            "value": "7edfb519-9d60-4cd9-b4f4-74dd64d622b9"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "400dd9dcec15bf02",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_nOutfitVariation",
+            "value": 0
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
