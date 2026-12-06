@@ -1,247 +1,367 @@
 {
-	"tempHash": "00509CF8C1BBC557",
-	"tbluHash": "00F8274403D36DB8",
-	"patch": [
-		{
-			"SubEntityOperation": [
-				"eda160210d5ac627",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"eda160210d5ac627",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"f9ee1a62205c2f1c",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"f9ee1a62205c2f1c",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"913ce878017fe73e",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"913ce878017fe73e",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"819514f9c166d1af",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"819514f9c166d1af",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"782598c8ce801df1",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"782598c8ce801df1",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"79a69595aed0b90e",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"79a69595aed0b90e",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"8ae38cdfb06920dc",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"8ae38cdfb06920dc",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"3b8a642da74a321b",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"3b8a642da74a321b",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"9d8a6f91c309d50b",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"9d8a6f91c309d50b",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"a1f3595ccb245010",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"a1f3595ccb245010",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"50f32c75a8040ba1",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"50f32c75a8040ba1",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"95a82d052bf1bd16",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"95a82d052bf1bd16",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"2fbeac552e0cf4ec",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"2fbeac552e0cf4ec",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"c1c8e05e3840dd19",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"c1c8e05e3840dd19",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"400dd9dcec15bf02",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"400dd9dcec15bf02",
-				{
-					"RemovePropertyByName": "m_eGlowOverride"
-				}
-			]
-		}
-	],
-	"patchVersion": 6
+    "tempHash": "00509CF8C1BBC557",
+    "tbluHash": "00F8274403D36DB8",
+    "patch": [
+        {
+            "SubEntityOperation": [
+                "2fbeac552e0cf4ec",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "2fbeac552e0cf4ec",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "2fbeac552e0cf4ec",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "c1c8e05e3840dd19",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "c1c8e05e3840dd19",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "c1c8e05e3840dd19",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "79a69595aed0b90e",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "79a69595aed0b90e",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "79a69595aed0b90e",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "8ae38cdfb06920dc",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "8ae38cdfb06920dc",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "8ae38cdfb06920dc",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "3b8a642da74a321b",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "3b8a642da74a321b",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "3b8a642da74a321b",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "95a82d052bf1bd16",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "95a82d052bf1bd16",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "95a82d052bf1bd16",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "9d8a6f91c309d50b",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "9d8a6f91c309d50b",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "9d8a6f91c309d50b",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "50f32c75a8040ba1",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "50f32c75a8040ba1",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "50f32c75a8040ba1",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "a1f3595ccb245010",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "a1f3595ccb245010",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "a1f3595ccb245010",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "400dd9dcec15bf02",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "400dd9dcec15bf02",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "400dd9dcec15bf02",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "eda160210d5ac627",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "eda160210d5ac627",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "eda160210d5ac627",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "913ce878017fe73e",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "913ce878017fe73e",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "913ce878017fe73e",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "782598c8ce801df1",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "782598c8ce801df1",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "782598c8ce801df1",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "819514f9c166d1af",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "819514f9c166d1af",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "819514f9c166d1af",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "f9ee1a62205c2f1c",
+                {
+                    "RemovePropertyByName": "m_pCompiledBehaviorTree"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "f9ee1a62205c2f1c",
+                {
+                    "SetFactory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype"
+                }
+            ]
+        },
+        {
+            "SubEntityOperation": [
+                "f9ee1a62205c2f1c",
+                {
+                    "SetBlueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint"
+                }
+            ]
+        }
+    ],
+    "patchVersion": 6
 }

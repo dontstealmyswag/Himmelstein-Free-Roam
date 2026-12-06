@@ -1,0 +1,16 @@
+{
+    "tempHash": "00509CF8C1BBC557",
+    "tbluHash": "00F8274403D36DB8",
+    "patch": [
+        {
+            "RemoveEntityByID": "0988dc0127797050"
+        },
+        {
+            "RemoveEntityByID": "e7f08af2481616fb"
+        },
+        {
+            "RemoveEntityByID": "3376b0e4e3cf3e37"
+        }
+    ],
+    "patchVersion": 6
+}
