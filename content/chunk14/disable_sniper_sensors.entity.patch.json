@@ -1,18 +1,28 @@
 {
-	"tempHash": "00509CF8C1BBC557",
-	"tbluHash": "00F8274403D36DB8",
-	"patch": [
-		{
-			"SubEntityOperation": [
-				"5f07168aaddb0a63",
-				{
-					"SetPropertyValue": {
-						"property_name": "m_bValue",
-						"value": false
-					}
-				}
-			]
-		}
-	],
-	"patchVersion": 6
+    "tempHash": "00509CF8C1BBC557",
+    "tbluHash": "00F8274403D36DB8",
+    "patch": [
+        {
+            "RemoveEntityByID": "10efda6e3978796d"
+        },
+        {
+            "RemoveEntityByID": "906bc18dd7327707"
+        },
+        {
+            "RemoveEntityByID": "5f07168aaddb0a63"
+        },
+        {
+            "RemoveEntityByID": "27c544780a34896a"
+        },
+        {
+            "RemoveEntityByID": "a3136c2106c19f54"
+        },
+        {
+            "RemoveEntityByID": "79f56db781eceb3b"
+        },
+        {
+            "RemoveEntityByID": "65f0c0e48ffd16f3"
+        }
+    ],
+    "patchVersion": 6
 }
