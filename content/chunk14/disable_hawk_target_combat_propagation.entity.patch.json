@@ -1,0 +1,43 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "bc1e35ae7187e8dc",
+        {
+          "RemoveEventConnection": [
+            "OnTrue",
+            "EnterCombat",
+            "8a262d74302a1cc8"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "83d1f104d24a3c90",
+        {
+          "RemoveEventConnection": [
+            "OnTrue",
+            "EnterCombat",
+            "40d296a6a3055945"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "d65de54c0122ab6e",
+        {
+          "RemoveEventConnection": [
+            "OnTrue",
+            "EnterCombat",
+            "d6c95bbc7c3e0e74"
+          ]
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
