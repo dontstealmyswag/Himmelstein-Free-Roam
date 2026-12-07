@@ -161,6 +161,30 @@
           "RemovePropertyByName": "m_pCompiledBehaviorTree"
         }
       ]
+    },
+    {
+      "SubEntityOperation": [
+        "f518183cfbbf47ab",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "ac5055098ed41014",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "0876ee412995f0fb",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
     }
   ],
   "patchVersion": 6
