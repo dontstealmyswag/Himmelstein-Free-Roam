@@ -1,191 +1,167 @@
 {
-	"tempHash": "00509CF8C1BBC557",
-	"tbluHash": "00F8274403D36DB8",
-	"patch": [
-		{
-			"SubEntityOperation": [
-				"918fc55723f42bcf",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"8e219203fea2f5a4",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"f518183cfbbf47ab",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"ac5055098ed41014",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"0876ee412995f0fb",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"06a0cc6b72fa5709",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"d84ee599d640ba7a",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"7805f89bf445eb7a",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"60d54e718ed28761",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"f40443c6a89f36fb",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"5fc368dfbdb0cf7c",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"dacbe23edffd289b",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"099a6d8fb0f39484",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"16f4fcbe8bba0430",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"355eebbc0cb6a4a6",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"995c5bf6a579b2b8",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"796b5576e4caa47a",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"89d195a73a2d7eb2",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"0d38d7c2c37983ca",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"87e20a5fd199055f",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"2dddd61d8e8bbe27",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"496bfbacfd437712",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		},
-		{
-			"SubEntityOperation": [
-				"bc20abb183b402b2",
-				{
-					"RemovePropertyByName": "m_pCompiledBehaviorTree"
-				}
-			]
-		}
-	],
-	"patchVersion": 6
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "918fc55723f42bcf",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "8e219203fea2f5a4",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "06a0cc6b72fa5709",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "d84ee599d640ba7a",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "7805f89bf445eb7a",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "60d54e718ed28761",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "f40443c6a89f36fb",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "5fc368dfbdb0cf7c",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "dacbe23edffd289b",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "099a6d8fb0f39484",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "16f4fcbe8bba0430",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "355eebbc0cb6a4a6",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "995c5bf6a579b2b8",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "796b5576e4caa47a",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "89d195a73a2d7eb2",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "0d38d7c2c37983ca",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "87e20a5fd199055f",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2dddd61d8e8bbe27",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "496bfbacfd437712",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "bc20abb183b402b2",
+        {
+          "RemovePropertyByName": "m_pCompiledBehaviorTree"
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
 }
