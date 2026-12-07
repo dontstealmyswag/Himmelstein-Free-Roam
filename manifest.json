@@ -1,305 +1,115 @@
 {
-  "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-  "id": "dontstealmyswag.HimmelsteinFreeRoam",
-  "name": "Himmelstein Free-roam",
-  "description": "Prototype for Himmelstein sandbox environment.",
-  "authors": [
-    "dontstealmyswag"
-  ],
-  "frameworkVersion": "2.33.46",
-  "version": "0.2.0",
-  "contentFolders": [
-    "content"
-  ],
-  "blobsFolders": [
-    "blobs"
-  ],
-  "dependencies": [
-    {
-      "runtimeID": "005DCD11A1898C06",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00F9CB6A54A25832",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "006540F9B3ABE198",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "006534A6A48DD952",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00D98058A63761D7",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "005BEA817AB83688",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00E95B973DD44755",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "008B1B203C9F6275",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "005B2A6454B76874",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00808A03B82188F7",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00CD53973C0EAA21",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "004A0F66EB8B0DA1",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "007A88FE7252D80D",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "0030825F5C8AA5A4",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00768128B1D2B6BE",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "005A0FC0331C4A1A",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "000C288A323918F9",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00E70A873F07E510",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00359C21CF70F7B4",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "007CB4FA59D6C2ED",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "007B455E5800CC3C",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "009416B53A6B52D5",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "0097C50A5C4E983C",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00626F6D39B0DBE7",
-      "toChunk": 14
-    },
-    {
-      "runtimeID": "00DBD6094395348F",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00AB29A29AB3CBB3",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "002662631E71A961",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00001552BB3476E1",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00206B01A3298F17",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00E734F56E8450BF",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "000516AAE5803850",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "005BD5EA35E75C4C",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00AEB23CBC71EE3D",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00D6C4C29D188399",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0023897B4B9EFD91",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "001CF6359D7991EA",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00CC0FBF3A06EEA1",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0019C2CE7F29B371",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0023917142098DCF",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00A50781F677DA18",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0076AFCD983332D6",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "004463ED10F28602",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00A076DEAE79187A",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00115E711A283DE9",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0004640C3E8D2AE4",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00891720E86CE356",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "001D40A5BE4771B6",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00D1EE21C681570E",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00F4C61EAC00BC04",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "003802A3D47FF075",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0091C5C084895CB7",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00DAA50CB9D18DC7",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "008DAAD36BC1E9B5",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "001C6910BFE07D73",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00977F1FD76B51B9",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "009D26BDFECA183D",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00C5BD92AD1B4970",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00325D484C581077",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0048FB1091CBD927",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "004B43B278B89E2D",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "00B1192BC5A6912E",
-      "toChunk": 14,
-      "portFromChunk1": true
-    },
-    {
-      "runtimeID": "008503DBBCF9B4EE",
-      "toChunk": 14,
-      "portFromChunk1": true
-    }
-  ]
+    "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
+    "id": "dontstealmyswag.HimmelsteinFreeRoam",
+    "name": "Himmelstein Free-roam",
+    "description": "Prototype for Himmelstein sandbox environment.",
+    "authors": [
+        "dontstealmyswag"
+    ],
+    "frameworkVersion": "2.33.46",
+    "version": "0.2.0",
+    "contentFolders": [
+        "content"
+    ],
+    "blobsFolders": [
+        "blobs"
+    ],
+    "dependencies": [
+        {
+            "runtimeID": "005DCD11A1898C06",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00F9CB6A54A25832",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "006540F9B3ABE198",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "006534A6A48DD952",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00D98058A63761D7",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "005BEA817AB83688",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00E95B973DD44755",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "008B1B203C9F6275",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "005B2A6454B76874",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00808A03B82188F7",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00CD53973C0EAA21",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "004A0F66EB8B0DA1",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "007A88FE7252D80D",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "0030825F5C8AA5A4",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00768128B1D2B6BE",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "005A0FC0331C4A1A",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "000C288A323918F9",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00E70A873F07E510",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00359C21CF70F7B4",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "007CB4FA59D6C2ED",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "007B455E5800CC3C",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "009416B53A6B52D5",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "0097C50A5C4E983C",
+            "toChunk": 14
+        },
+        {
+            "runtimeID": "00626F6D39B0DBE7",
+            "toChunk": 14
+        }
+    ]
 }
