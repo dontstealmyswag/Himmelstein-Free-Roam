@@ -1,0 +1,3112 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "RemoveEntityByID": "9867e5c8b442a40c"
+    },
+    {
+      "RemoveEntityByID": "56e22c6466d3e306"
+    },
+    {
+      "RemoveEntityByID": "25176740dcf2ce53"
+    },
+    {
+      "RemoveEntityByID": "8645bc586755d033"
+    },
+    {
+      "RemoveEntityByID": "2dac1e573edf77b4"
+    },
+    {
+      "RemoveEntityByID": "c2e5758691aff856"
+    },
+    {
+      "RemoveEntityByID": "d839d9154c440fcd"
+    },
+    {
+      "RemoveEntityByID": "d2c1c3c09eee8864"
+    },
+    {
+      "RemoveEntityByID": "cebcbae801187a93"
+    },
+    {
+      "RemoveEntityByID": "cb4e1b318133f420"
+    },
+    {
+      "RemoveEntityByID": "c96859bfd1b1840c"
+    },
+    {
+      "RemoveEntityByID": "b605d20605da289e"
+    },
+    {
+      "RemoveEntityByID": "b1770e61ab8063e8"
+    },
+    {
+      "RemoveEntityByID": "a89a68e04ae41189"
+    },
+    {
+      "RemoveEntityByID": "a4579df1b4f7d46a"
+    },
+    {
+      "RemoveEntityByID": "9928986cd6d972ba"
+    },
+    {
+      "RemoveEntityByID": "95eb67df68dee6eb"
+    },
+    {
+      "RemoveEntityByID": "95c948b35ab64bdb"
+    },
+    {
+      "RemoveEntityByID": "91d507d62f1516cd"
+    },
+    {
+      "RemoveEntityByID": "8db1028f8754e87c"
+    },
+    {
+      "RemoveEntityByID": "86a1d117e620f4e7"
+    },
+    {
+      "RemoveEntityByID": "85e053ae60853c02"
+    },
+    {
+      "RemoveEntityByID": "82e999072a09b2c9"
+    },
+    {
+      "RemoveEntityByID": "8178b584c2bb9fe1"
+    },
+    {
+      "RemoveEntityByID": "812d0d111e61757d"
+    },
+    {
+      "RemoveEntityByID": "700fd46b349196f0"
+    },
+    {
+      "RemoveEntityByID": "6e98b5b6149d8af9"
+    },
+    {
+      "RemoveEntityByID": "6b8cf72e279b2f35"
+    },
+    {
+      "RemoveEntityByID": "694b715c28e1a486"
+    },
+    {
+      "RemoveEntityByID": "655f25d73223c71d"
+    },
+    {
+      "RemoveEntityByID": "605018cc8836fd5d"
+    },
+    {
+      "RemoveEntityByID": "5da1fff0e98c4848"
+    },
+    {
+      "RemoveEntityByID": "5b7e6b57c3e1e982"
+    },
+    {
+      "RemoveEntityByID": "5544df34a24f63a2"
+    },
+    {
+      "RemoveEntityByID": "46da2589aec73a21"
+    },
+    {
+      "RemoveEntityByID": "464199571fe173f6"
+    },
+    {
+      "RemoveEntityByID": "4389c9321029c3ac"
+    },
+    {
+      "RemoveEntityByID": "42fb7bfd28848a52"
+    },
+    {
+      "RemoveEntityByID": "414d5d5fbeb193ba"
+    },
+    {
+      "RemoveEntityByID": "3c6997e5be4f749f"
+    },
+    {
+      "RemoveEntityByID": "38cd9f5c6b81566d"
+    },
+    {
+      "RemoveEntityByID": "37acffd47a138b54"
+    },
+    {
+      "RemoveEntityByID": "3798e59a2e3c14e7"
+    },
+    {
+      "RemoveEntityByID": "2a128e53290da9ab"
+    },
+    {
+      "RemoveEntityByID": "21951b7b188e7b70"
+    },
+    {
+      "RemoveEntityByID": "20f7e81c57619e0f"
+    },
+    {
+      "RemoveEntityByID": "1f95ffadac1f9b48"
+    },
+    {
+      "RemoveEntityByID": "0a0aac63f6472def"
+    },
+    {
+      "RemoveEntityByID": "08237b36aa493575"
+    },
+    {
+      "RemoveEntityByID": "01ea0ccad64f3ad4"
+    },
+    {
+      "RemoveEntityByID": "008a2c2d79a04a82"
+    },
+    {
+      "RemoveEntityByID": "fb1462d5cfda2a3d"
+    },
+    {
+      "RemoveEntityByID": "e5f107d498b2fe79"
+    },
+    {
+      "RemoveEntityByID": "d9b5ae27d16e6d7e"
+    },
+    {
+      "RemoveEntityByID": "bd0bbebc9fe75f24"
+    },
+    {
+      "RemoveEntityByID": "9340721490a8e9b3"
+    },
+    {
+      "RemoveEntityByID": "5940d590da362c09"
+    },
+    {
+      "RemoveEntityByID": "4b6a95c75a419704"
+    },
+    {
+      "RemoveEntityByID": "39fe16878750f030"
+    },
+    {
+      "RemoveEntityByID": "363be2abaa05819e"
+    },
+    {
+      "RemoveEntityByID": "353bd59ac0f97bcb"
+    },
+    {
+      "RemoveEntityByID": "248f04836e79438f"
+    },
+    {
+      "RemoveEntityByID": "1d7367c44a070abd"
+    },
+    {
+      "RemoveEntityByID": "025fb96950f2d967"
+    },
+    {
+      "RemoveEntityByID": "02a4989c7a3cda7e"
+    },
+    {
+      "RemoveEntityByID": "04cf016fcd458fe4"
+    },
+    {
+      "RemoveEntityByID": "0558ce3278455e56"
+    },
+    {
+      "RemoveEntityByID": "074624471a0df81d"
+    },
+    {
+      "RemoveEntityByID": "0876ee412995f0fb"
+    },
+    {
+      "RemoveEntityByID": "0a27f266e2a45bec"
+    },
+    {
+      "RemoveEntityByID": "0dce6bf91fbba9bb"
+    },
+    {
+      "RemoveEntityByID": "1181670fbe4c9b78"
+    },
+    {
+      "RemoveEntityByID": "127d788e6045d761"
+    },
+    {
+      "RemoveEntityByID": "134311f1fcb7b899"
+    },
+    {
+      "RemoveEntityByID": "147199ca9ae1923a"
+    },
+    {
+      "RemoveEntityByID": "16b837aa97b8fa1a"
+    },
+    {
+      "RemoveEntityByID": "17fe6d4b9ef1f0b0"
+    },
+    {
+      "RemoveEntityByID": "185ab6ceb6387f2a"
+    },
+    {
+      "RemoveEntityByID": "1a1ecfdb1586d7eb"
+    },
+    {
+      "RemoveEntityByID": "1e17d43577f8ea59"
+    },
+    {
+      "RemoveEntityByID": "2132041ef142b058"
+    },
+    {
+      "RemoveEntityByID": "24976fc16917ecf5"
+    },
+    {
+      "RemoveEntityByID": "267e9bb3c8859928"
+    },
+    {
+      "RemoveEntityByID": "273bd7aaf9336fec"
+    },
+    {
+      "RemoveEntityByID": "2fcb12c40c25b563"
+    },
+    {
+      "RemoveEntityByID": "32fcd054f9bf9bc3"
+    },
+    {
+      "RemoveEntityByID": "360797f8b38db0e2"
+    },
+    {
+      "RemoveEntityByID": "3a79bd3fe1824146"
+    },
+    {
+      "RemoveEntityByID": "3c9f46bcc7e6e395"
+    },
+    {
+      "RemoveEntityByID": "3cd955286f44a2a7"
+    },
+    {
+      "RemoveEntityByID": "3f43264e9b094c73"
+    },
+    {
+      "RemoveEntityByID": "3f721819d37c07b5"
+    },
+    {
+      "RemoveEntityByID": "404070daa9212e16"
+    },
+    {
+      "RemoveEntityByID": "41c2e1107246d2ce"
+    },
+    {
+      "RemoveEntityByID": "42921d4dcccd4b92"
+    },
+    {
+      "RemoveEntityByID": "43ff46013b62b973"
+    },
+    {
+      "RemoveEntityByID": "4573a496947d4954"
+    },
+    {
+      "RemoveEntityByID": "4adf9ee25d66ffd7"
+    },
+    {
+      "RemoveEntityByID": "5028fa587b794598"
+    },
+    {
+      "RemoveEntityByID": "507010f6e90a8c93"
+    },
+    {
+      "RemoveEntityByID": "531fc52ac0f3699b"
+    },
+    {
+      "RemoveEntityByID": "535668c8ba8c096c"
+    },
+    {
+      "RemoveEntityByID": "54fcef70599fe2ee"
+    },
+    {
+      "RemoveEntityByID": "5536aa412d1e17e3"
+    },
+    {
+      "RemoveEntityByID": "5756d88db988282d"
+    },
+    {
+      "RemoveEntityByID": "58e2ceddaf101df6"
+    },
+    {
+      "RemoveEntityByID": "5de120a1b2750fff"
+    },
+    {
+      "RemoveEntityByID": "60a2d89d1b0def02"
+    },
+    {
+      "RemoveEntityByID": "6200ce8f2fcdbb20"
+    },
+    {
+      "RemoveEntityByID": "66262614b5c63f78"
+    },
+    {
+      "RemoveEntityByID": "67e1b7fb6c96ba83"
+    },
+    {
+      "RemoveEntityByID": "6bc2203818d255e4"
+    },
+    {
+      "RemoveEntityByID": "6d14f2359e261e36"
+    },
+    {
+      "RemoveEntityByID": "6d6e46f695862a65"
+    },
+    {
+      "RemoveEntityByID": "6e1f8e939bb2a54e"
+    },
+    {
+      "RemoveEntityByID": "6e958af4345c880e"
+    },
+    {
+      "RemoveEntityByID": "6f633da69d70a63a"
+    },
+    {
+      "RemoveEntityByID": "7136322a5e30b14b"
+    },
+    {
+      "RemoveEntityByID": "7278e32d3643e34b"
+    },
+    {
+      "RemoveEntityByID": "7378696bd24bf06e"
+    },
+    {
+      "RemoveEntityByID": "7603f5e97ca799e5"
+    },
+    {
+      "RemoveEntityByID": "7bd4a57e0d122b56"
+    },
+    {
+      "RemoveEntityByID": "84ab34ad2d5a6532"
+    },
+    {
+      "RemoveEntityByID": "8742f786578e57ab"
+    },
+    {
+      "RemoveEntityByID": "8910d15ef56275c1"
+    },
+    {
+      "RemoveEntityByID": "8c4ddffffdd180f9"
+    },
+    {
+      "RemoveEntityByID": "8d187361c534fd31"
+    },
+    {
+      "RemoveEntityByID": "8e924a7f8edd98db"
+    },
+    {
+      "RemoveEntityByID": "918464b3ba4834aa"
+    },
+    {
+      "RemoveEntityByID": "978d19b18be06a6f"
+    },
+    {
+      "RemoveEntityByID": "9876c24ae2fabd0d"
+    },
+    {
+      "RemoveEntityByID": "98789a90a12cbb0e"
+    },
+    {
+      "RemoveEntityByID": "98f50d4bb2b6a748"
+    },
+    {
+      "RemoveEntityByID": "9953d6de1f0b03f6"
+    },
+    {
+      "RemoveEntityByID": "99fe4e39b4f53455"
+    },
+    {
+      "RemoveEntityByID": "9b14c63f4e38d760"
+    },
+    {
+      "RemoveEntityByID": "9b30eb3fbd2b134f"
+    },
+    {
+      "RemoveEntityByID": "9e2d8099d8266e6d"
+    },
+    {
+      "RemoveEntityByID": "9f0a5fa644f03798"
+    },
+    {
+      "RemoveEntityByID": "a33c6bdf26469e33"
+    },
+    {
+      "RemoveEntityByID": "a69e1c77b6ee279b"
+    },
+    {
+      "RemoveEntityByID": "ab2a3b0dfe966a8e"
+    },
+    {
+      "RemoveEntityByID": "aba3daf05cabe2f4"
+    },
+    {
+      "RemoveEntityByID": "ac5055098ed41014"
+    },
+    {
+      "RemoveEntityByID": "b2c2ec0fb6e58bd9"
+    },
+    {
+      "RemoveEntityByID": "b9493b575853b049"
+    },
+    {
+      "RemoveEntityByID": "bca47fcb7cc0d303"
+    },
+    {
+      "RemoveEntityByID": "bfdebc7417e8e021"
+    },
+    {
+      "RemoveEntityByID": "c0cc04efa782b338"
+    },
+    {
+      "RemoveEntityByID": "c214a8a85696ffc4"
+    },
+    {
+      "RemoveEntityByID": "ca179fafafdf48bc"
+    },
+    {
+      "RemoveEntityByID": "cac3bb62bf08e52a"
+    },
+    {
+      "RemoveEntityByID": "ce88baf9469fe64d"
+    },
+    {
+      "RemoveEntityByID": "cedee8003eb38024"
+    },
+    {
+      "RemoveEntityByID": "d0ef77b9accfcca4"
+    },
+    {
+      "RemoveEntityByID": "d2bbb5ee011da16a"
+    },
+    {
+      "RemoveEntityByID": "de7a83268be1ca9f"
+    },
+    {
+      "RemoveEntityByID": "df294dfa84df18a2"
+    },
+    {
+      "RemoveEntityByID": "df375b8c856bce6d"
+    },
+    {
+      "RemoveEntityByID": "e1be670723ee7b89"
+    },
+    {
+      "RemoveEntityByID": "e2729c1f069b9e89"
+    },
+    {
+      "RemoveEntityByID": "e35b8e18ff30723f"
+    },
+    {
+      "RemoveEntityByID": "e661a7841839f3e9"
+    },
+    {
+      "RemoveEntityByID": "e8a5f02b2cddc644"
+    },
+    {
+      "RemoveEntityByID": "eae0bd0a9ddb5863"
+    },
+    {
+      "RemoveEntityByID": "efd270f37d249c11"
+    },
+    {
+      "RemoveEntityByID": "efd5266da3137868"
+    },
+    {
+      "RemoveEntityByID": "f25c60612104b100"
+    },
+    {
+      "RemoveEntityByID": "f3d6c69bccce3f2d"
+    },
+    {
+      "RemoveEntityByID": "f518183cfbbf47ab"
+    },
+    {
+      "RemoveEntityByID": "f534496d6f2d40ad"
+    },
+    {
+      "AddEntity": [
+        "a69e1c77b6ee279b",
+        {
+          "parent": "1ab5ccc20f685995",
+          "name": "Music should be playing",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "fb83e14e46bd79ba",
+        {
+          "parent": "1ab5ccc20f685995",
+          "name": "Mendoza Tango Trio",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "34c237d6b85f70c6",
+        {
+          "parent": "fa3701d645f1b1a4",
+          "name": "Chair_Antique_Dinner_Basic_Italy_A_00_22",
+          "factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/chair_antique_dinner_basic_italy_a_00.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/chair_antique_dinner_basic_italy_a_00.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 109.47210992712462
+                },
+                "position": {
+                  "x": 45.52831930558267,
+                  "y": -26.756337808919262,
+                  "z": -5.995818195343016
+                }
+              }
+            },
+            "Wine_Crate_01": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fDiffusePower": {
+              "type": "float32",
+              "value": 0.25
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4cad1a05749b0e14",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Band playing",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_set.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "b800cccdcca6b9bc"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6e6da8f16dcedb14",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Violinist",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": -9.999999974752427e-07,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "dc6a4d8b-ffab-4fd2-96cb-8c0f3590a860"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "6ab03e04-9e88-4237-a596-96e3135420ab"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 1
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Fabricio Giordano"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "2e94c6e4f4bca57c",
+              "postInit": true
+            }
+          },
+          "exposedEntities": {
+            "Violinist Dead": {
+              "isArray": false,
+              "refersTo": [
+                "c4474e17cf88175a"
+              ]
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7373f7c85c077825",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Pianist Provider",
+          "factory": "[modules:/zactorproviderdirect.class].pc_entitytype",
+          "blueprint": "[modules:/zactorproviderdirect.class].pc_entityblueprint",
+          "properties": {
+            "m_aActors": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "a648d2ad1cfb34d4"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a141b34ca3a32933",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Violinist Provider",
+          "factory": "[modules:/zactorproviderdirect.class].pc_entitytype",
+          "blueprint": "[modules:/zactorproviderdirect.class].pc_entityblueprint",
+          "properties": {
+            "m_aActors": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "6e6da8f16dcedb14"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a26f655d00e81cbd",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Band on stage",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "007b8c0407f7b179",
+                "3a386798cab8c9f0",
+                "d752fe03ff243699"
+              ]
+            },
+            "m_bTerminateOnDone": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eExclusionLayer": {
+              "type": "EExclusionLayer",
+              "value": "EL_NONE"
+            },
+            "m_bAllowPausedDramesToBeActive": {
+              "type": "bool",
+              "value": false
+            },
+            "m_aDescriptors": {
+              "type": "TArray<EDramaSituationDescriptors>",
+              "value": []
+            },
+            "m_nCooldown": {
+              "type": "float32",
+              "value": 15.0
+            },
+            "m_aHigherPriority": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": []
+            },
+            "m_aStartConditions": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "bc419d9b74edc981"
+              ]
+            }
+          },
+          "events": {
+            "BandPlaying": {
+              "SetTrue": [
+                "4cad1a05749b0e14"
+              ]
+            },
+            "StoppedPlaying": {
+              "SetFalse": [
+                "4cad1a05749b0e14"
+              ]
+            }
+          },
+          "exposedEntities": {
+            "Shake_Hands_B_Position": {
+              "isArray": false,
+              "refersTo": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a648d2ad1cfb34d4",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Pianist",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "8c662a54-19f2-44b7-b840-82d4c5734725"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "6ab03e04-9e88-4237-a596-96e3135420ab"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Igone Ramirez"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "954e481534c1001b",
+              "postInit": true
+            }
+          },
+          "exposedEntities": {
+            "Pianist Dead": {
+              "isArray": false,
+              "refersTo": [
+                "31aae10d5251faa3"
+              ]
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ad008e1d337ef46e",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Cellist",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 3.999999989900971e-06,
+                  "z": 0.0
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "e3fd2ea7-c1d8-412a-89fe-9939c0c0cbdc"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "6ab03e04-9e88-4237-a596-96e3135420ab"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 2
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Fraco Blanco"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "152541aed8b5034b",
+              "postInit": true
+            }
+          },
+          "exposedEntities": {
+            "Cellist Dead": {
+              "isArray": false,
+              "refersTo": [
+                "85dfd04d0ef1cc08"
+              ]
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b800cccdcca6b9bc",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Band Playing",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "events": {
+            "OnTrue": {
+              "Inactive": [
+                "e018b38453f6942a"
+              ],
+              "In": [
+                "2cc2d2e917e75d73"
+              ]
+            },
+            "OnFalse": {
+              "In": [
+                "5f61bb3bd5a1da7d"
+              ],
+              "Abort": [
+                "feedbaad14000020"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "bc419d9b74edc981",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Player approached",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "cd10825f81bff9f8",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Cellist Provider",
+          "factory": "[modules:/zactorproviderdirect.class].pc_entitytype",
+          "blueprint": "[modules:/zactorproviderdirect.class].pc_entityblueprint",
+          "properties": {
+            "m_aActors": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "ad008e1d337ef46e"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d695d551977bf4fd",
+        {
+          "parent": "fb83e14e46bd79ba",
+          "name": "Mendoza Tango - Positional Audio",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "007b8c0407f7b179",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Pianist",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "7373f7c85c077825",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "02fa513f79892ec6",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "a26f655d00e81cbd",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "152541aed8b5034b",
+                "aa7d86510fbc9347",
+                "21cc850508783ce3"
+              ],
+              "Set": [
+                "c85e42faeae5d14f",
+                "ceed693b461fa90f",
+                "7e63923e10be8476"
+              ],
+              "In": [
+                "feedbaad14000020"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "08ca083d1bb6ff42",
+        {
+          "parent": "ad008e1d337ef46e",
+          "name": "Cellist",
+          "factory": "[modules:/zactordeathentity.class].pc_entitytype",
+          "blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+          "properties": {
+            "m_rActor": {
+              "type": "SEntityTemplateReference",
+              "value": "ad008e1d337ef46e"
+            }
+          },
+          "events": {
+            "OnDead": {
+              "SetTrue": [
+                "85dfd04d0ef1cc08"
+              ],
+              "SetFalse": [
+                "c2ddf888e07fe0cf"
+              ]
+            },
+            "OnAlive": {
+              "SetFalse": [
+                "85dfd04d0ef1cc08"
+              ],
+              "SetTrue": [
+                "c2ddf888e07fe0cf"
+              ]
+            },
+            "OnPacified": {
+              "SetFalse": [
+                "c2ddf888e07fe0cf"
+              ]
+            },
+            "OnBodyBagged": {
+              "SetTrue": [
+                "76973e374f93217d"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0ad539616424664f",
+        {
+          "parent": "a648d2ad1cfb34d4",
+          "name": "Pianist conscious",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0e2d95163cacdc80",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no1_piano",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no1_piano.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "1bb994228fc917d2",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          },
+          "events": {
+            "MainEventEnded": {
+              "Poll": [
+                "6fd8bee0371ffad9"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "152541aed8b5034b",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Act_MR_Sit_Play_Cello",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_l06_magpie.template?/act_mr_sit_play_cello.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l06_magpie.template?/act_mr_sit_play_cello.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 109.99975075947168
+                },
+                "position": {
+                  "x": 45.025019592447904,
+                  "y": -26.563192056966137,
+                  "z": -5.996723232269287
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "3a386798cab8c9f0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "1bb994228fc917d2",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "3dAE_TangoBand_Piano",
+          "factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 90.0
+                },
+                "position": {
+                  "x": 44.85837398325548,
+                  "y": -29.992179868839816,
+                  "z": -4.716679153442382
+                }
+              }
+            },
+            "m_nMaxObstruction": {
+              "type": "int32",
+              "value": 80
+            },
+            "m_bUseRaycastObstruction": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "21cc850508783ce3",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Act_MR_Waiter_Stand_ArmsBack",
+          "factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_waiter_stand_armsback.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_waiter_stand_armsback.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "d752fe03ff243699",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "2e94c6e4f4bca57c",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2ab3443d7cb9066b",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "SignalPipe_Void_02",
+          "factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+          "events": {
+            "Out": {
+              "Send": [
+                "4e0477d4ae66f17b",
+                "48259e0fbbb42841",
+                "c52112d722036397"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2cc2d2e917e75d73",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "SignalPipe_Void",
+          "factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+          "events": {
+            "Out": {
+              "Send": [
+                "0e2d95163cacdc80",
+                "eeb589c4fda61bd3",
+                "ecd06a023c5cadd5"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2e94c6e4f4bca57c",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Act_MR_Stand_Play_Violine",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_sc_hawk.template?/act_mr_stand_play_violine.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_sc_hawk.template?/act_mr_stand_play_violine.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 94.99978459026744
+                },
+                "position": {
+                  "x": 46.22331518570962,
+                  "y": -29.202390360188797,
+                  "z": -6.016721782684326
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "d752fe03ff243699",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "outputCopying": {
+            "OnViolinStartPlay": {
+              "BandPlaying": [
+                "a26f655d00e81cbd"
+              ]
+            }
+          },
+          "subsets": {
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "31aae10d5251faa3",
+        {
+          "parent": "a648d2ad1cfb34d4",
+          "name": "Pianist Dead",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "3a386798cab8c9f0",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Cellist",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "cd10825f81bff9f8"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "3c89a11cc57b3c7c",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Paused",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": {
+                "ref": "02fa513f79892ec6",
+                "externalScene": null,
+                "exposedEntity": "Paused"
+              },
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnTrue": {
+              "Done": [
+                "02fa513f79892ec6"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "48259e0fbbb42841",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no3_violin_02",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "8bfd11f33bd2333e",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no3_violin.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4e0477d4ae66f17b",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no3_piano_02",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "1bb994228fc917d2",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no3_piano.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          },
+          "events": {
+            "MainEventEnded": {
+              "Poll": [
+                "99c864ef296ba572"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "587680820a4989e2",
+        {
+          "parent": "6e6da8f16dcedb14",
+          "name": "Violinist conscious",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "5a88e270522fdf5e",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "TimerConditional",
+          "factory": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_pCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "954e481534c1001b"
+            },
+            "m_nInterval": {
+              "type": "int32",
+              "value": 10000
+            },
+            "m_bRepeatWhileTrue": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "events": {
+            "TimeOut": {
+              "Play": [
+                "152541aed8b5034b"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "5f61bb3bd5a1da7d",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "SignalPipe_Void_StopTango",
+          "factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+          "events": {
+            "Out": {
+              "Stop": [
+                "48259e0fbbb42841",
+                "c52112d722036397",
+                "4e0477d4ae66f17b",
+                "eeb4bfa985a77247",
+                "9bc06f8074dbedda",
+                "ddd59501f38cef9a",
+                "eeb589c4fda61bd3",
+                "ecd06a023c5cadd5",
+                "0e2d95163cacdc80"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "61e3ec350b8f32da",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "3dAE_TangoBand_DoubleBass",
+          "factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 90.0
+                },
+                "position": {
+                  "x": 44.901125854654936,
+                  "y": -25.811696695638012,
+                  "z": -4.35129409790039
+                }
+              }
+            },
+            "m_nMaxObstruction": {
+              "type": "int32",
+              "value": 80
+            },
+            "m_bUseRaycastObstruction": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6c3dfa10a407443f",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "TimerSimple",
+          "factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "Delay time (ms)": {
+              "type": "int32",
+              "value": 1200
+            }
+          },
+          "events": {
+            "Out": {
+              "Start": [
+                "2e94c6e4f4bca57c"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6fd8bee0371ffad9",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "ValueBool_Poll_CheckifBandReadyANDAlive2",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "e182bd93f19d5621"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "In": [
+                "bec445de5cd56c1f"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "76973e374f93217d",
+        {
+          "parent": "ad008e1d337ef46e",
+          "name": "Cellist Bodybagged",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7e63923e10be8476",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "AIModifierRole 3",
+          "factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+          "blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+          "properties": {
+            "m_pRole": {
+              "type": "SEntityTemplateReference",
+              "value": "007b8c0407f7b179"
+            },
+            "m_bIgnoreLowNoise": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreSillyHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreAnnoyingHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreDistractions": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bSuppressSocialGreeting": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "85dfd04d0ef1cc08",
+        {
+          "parent": "ad008e1d337ef46e",
+          "name": "Cellist Dead",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "8bfd11f33bd2333e",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "3dAE_TangoBand_Violin",
+          "factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": -80.00006910544425
+                },
+                "position": {
+                  "x": 46.85140509049478,
+                  "y": -29.43275992805989,
+                  "z": -4.42575698852539
+                }
+              }
+            },
+            "m_nMaxObstruction": {
+              "type": "int32",
+              "value": 80
+            },
+            "m_bUseRaycastObstruction": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "8c0ad456cd270eeb",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Band Ready",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "2115924dcaac25a2",
+                "bf3e50f0c518f1c5",
+                "c930cad045236da9"
+              ],
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnTrue": {
+              "Play": [
+                "152541aed8b5034b"
+              ],
+              "Start": [
+                "954e481534c1001b"
+              ],
+              "In": [
+                "6c3dfa10a407443f"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "954e481534c1001b",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Act_MR_Sit_ChairBasic_Play_Piano_075cm",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_sc_hawk.template?/act_mr_sit_chairbasic_play_piano_075cm.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_sc_hawk.template?/act_mr_sit_chairbasic_play_piano_075cm.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 5.000012956168007
+                },
+                "position": {
+                  "x": 44.481314046732045,
+                  "y": -31.30754852118357,
+                  "z": -6.000022945404052
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "007b8c0407f7b179",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "99c864ef296ba572",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "ValueBool_Poll_CheckifBandReadyANDAlive",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "e182bd93f19d5621"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "In": [
+                "2cc2d2e917e75d73"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9bc06f8074dbedda",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no2_db_01",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no2_db.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "61e3ec350b8f32da",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9d632ebbd0d2e996",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Violin act playing",
+          "factory": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActBehavior": {
+              "type": "SEntityTemplateReference",
+              "value": "2e94c6e4f4bca57c"
+            },
+            "m_bIsPlaying": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "outputCopying": {
+            "OnFalse": {
+              "StoppedPlaying": [
+                "a26f655d00e81cbd"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "aa7d86510fbc9347",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Act_MR_Stand_ArmsInSide",
+          "factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsinside.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsinside.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bAlignPosition": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "007b8c0407f7b179",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "954e481534c1001b",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "bec445de5cd56c1f",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "SignalPipe_Void_01",
+          "factory": "[modules:/zsignalpipeentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalpipeentity_void.class].pc_entityblueprint",
+          "events": {
+            "Out": {
+              "Send": [
+                "ddd59501f38cef9a",
+                "eeb4bfa985a77247",
+                "9bc06f8074dbedda"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c2ddf888e07fe0cf",
+        {
+          "parent": "ad008e1d337ef46e",
+          "name": "Cellist conscious",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c4474e17cf88175a",
+        {
+          "parent": "6e6da8f16dcedb14",
+          "name": "Violinist Dead",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c52112d722036397",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no3_db_02",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "61e3ec350b8f32da",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no3_db.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c77f9b90d0fec1d4",
+        {
+          "parent": "6e6da8f16dcedb14",
+          "name": "Violinist",
+          "factory": "[modules:/zactordeathentity.class].pc_entitytype",
+          "blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+          "properties": {
+            "m_rActor": {
+              "type": "SEntityTemplateReference",
+              "value": "6e6da8f16dcedb14",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnDead": {
+              "SetTrue": [
+                "c4474e17cf88175a"
+              ],
+              "SetFalse": [
+                "587680820a4989e2"
+              ]
+            },
+            "OnAlive": {
+              "SetFalse": [
+                "c4474e17cf88175a"
+              ],
+              "SetTrue": [
+                "587680820a4989e2"
+              ]
+            },
+            "OnPacified": {
+              "SetFalse": [
+                "587680820a4989e2"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c85e42faeae5d14f",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "AIModifierRole",
+          "factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+          "blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+          "properties": {
+            "m_pRole": {
+              "type": "SEntityTemplateReference",
+              "value": "d752fe03ff243699"
+            },
+            "m_bIgnoreLowNoise": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreSillyHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreAnnoyingHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreDistractions": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bSuppressSocialGreeting": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ceed693b461fa90f",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "AIModifierRole 2",
+          "factory": "[modules:/zaimodifierrole.class].pc_entitytype",
+          "blueprint": "[modules:/zaimodifierrole.class].pc_entityblueprint",
+          "properties": {
+            "m_pRole": {
+              "type": "SEntityTemplateReference",
+              "value": "3a386798cab8c9f0"
+            },
+            "m_bIgnoreLowNoise": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreSillyHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreAnnoyingHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bIgnoreDistractions": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bSuppressSocialGreeting": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d184c3cf4d726733",
+        {
+          "parent": "ad008e1d337ef46e",
+          "name": "Cellist is Not Concious",
+          "factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+          "blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+          "properties": {
+            "m_rCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "c2ddf888e07fe0cf",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d752fe03ff243699",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Violinist",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "a141b34ca3a32933",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ddd59501f38cef9a",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no2_piano_01",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no2_piano.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "1bb994228fc917d2",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          },
+          "events": {
+            "MainEventEnded": {
+              "Poll": [
+                "e8425ae6a622a5f3"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e018b38453f6942a",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "llama_tango_moment",
+          "factory": "[assembly:/sound/wwise/exportedwwisedata/states/levelspecific_states/llama/llama_tango_moment.wwisestategroup].pc_entitytype",
+          "blueprint": "[assembly:/sound/wwise/exportedwwisedata/states/levelspecific_states/llama/llama_tango_moment.wwisestategroup].pc_entityblueprint",
+          "properties": {
+            "m_sDefaultState": {
+              "type": "ZString",
+              "value": "Inactive"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e182bd93f19d5621",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "ValueBool_Operation_BandisReady",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "b800cccdcca6b9bc",
+                "0ad539616424664f",
+                "587680820a4989e2",
+                "c2ddf888e07fe0cf"
+              ],
+              "postInit": true
+            },
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ALL"
+            }
+          },
+          "events": {
+            "OnFalse": {
+              "In": [
+                "5f61bb3bd5a1da7d"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e338344c47aca2ba",
+        {
+          "parent": "a648d2ad1cfb34d4",
+          "name": "Pianist is Not Concious",
+          "factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+          "blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+          "properties": {
+            "m_rCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "0ad539616424664f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e8425ae6a622a5f3",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "ValueBool_Poll_CheckifBandReadyANDAlive3",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "e182bd93f19d5621"
+            }
+          },
+          "events": {
+            "PollTrue": {
+              "In": [
+                "2ab3443d7cb9066b"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "eabc0d9dd1fa9c78",
+        {
+          "parent": "a26f655d00e81cbd",
+          "name": "Playing",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_changed.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": {
+                "ref": "02fa513f79892ec6",
+                "externalScene": null,
+                "exposedEntity": "Playing"
+              },
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnFalse": {
+              "Clear": [
+                "c85e42faeae5d14f",
+                "ceed693b461fa90f",
+                "7e63923e10be8476"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ecd06a023c5cadd5",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no1_db",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no1_db.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "61e3ec350b8f32da",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "eeb4bfa985a77247",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no2_violin_01",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no2_violin.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "8bfd11f33bd2333e",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "eeb589c4fda61bd3",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "play_llama_tango_no1_violin",
+          "factory": "[modules:/zmusicevententity.class].pc_entitytype",
+          "blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
+          "properties": {
+            "m_pMainEvent": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_llama/play_llama_tango_no1_violin.wwiseevent].pc_wwisebank",
+                "flag": "5F"
+              }
+            },
+            "m_aEmitters": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "8bfd11f33bd2333e",
+                "b530676546c5236d"
+              ],
+              "postInit": true
+            },
+            "m_bMainEventEndedOnStop": {
+              "type": "bool",
+              "value": false
+            },
+            "m_fTransitionTime": {
+              "type": "float32",
+              "value": 0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f678eaaa94ef7a9f",
+        {
+          "parent": "6e6da8f16dcedb14",
+          "name": "Violinist is Not Concious",
+          "factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+          "blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+          "properties": {
+            "m_rCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "587680820a4989e2",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f97ee4368c016a96",
+        {
+          "parent": "a648d2ad1cfb34d4",
+          "name": "Pianist",
+          "factory": "[modules:/zactordeathentity.class].pc_entitytype",
+          "blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+          "properties": {
+            "m_rActor": {
+              "type": "SEntityTemplateReference",
+              "value": "a648d2ad1cfb34d4",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnDead": {
+              "SetTrue": [
+                "31aae10d5251faa3"
+              ],
+              "SetFalse": [
+                "0ad539616424664f"
+              ]
+            },
+            "OnAlive": {
+              "SetFalse": [
+                "31aae10d5251faa3"
+              ],
+              "SetTrue": [
+                "0ad539616424664f"
+              ]
+            },
+            "OnPacified": {
+              "SetFalse": [
+                "0ad539616424664f"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0b1495d83cf62a7d",
+        {
+          "parent": "8c0ad456cd270eeb",
+          "name": "Violinist Ready",
+          "factory": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bIsPlaying": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fMinDuration": {
+              "type": "float32",
+              "value": 2.0
+            },
+            "m_rActBehavior": {
+              "type": "SEntityTemplateReference",
+              "value": "21cc850508783ce3",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "0c84707dd83828e6",
+        {
+          "parent": "8c0ad456cd270eeb",
+          "name": "ValueBool_Operation",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "a18175c00960522e",
+                "0b1495d83cf62a7d"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2115924dcaac25a2",
+        {
+          "parent": "8c0ad456cd270eeb",
+          "name": "Pianist Ready",
+          "factory": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bIsPlaying": {
+              "type": "bool",
+              "value": true
+            },
+            "m_rActBehavior": {
+              "type": "SEntityTemplateReference",
+              "value": "aa7d86510fbc9347"
+            },
+            "m_fMinDuration": {
+              "type": "float32",
+              "value": 2.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "25c7d5bc9a4e97f8",
+        {
+          "parent": "152541aed8b5034b",
+          "name": "PFBox",
+          "factory": "[modules:/zpfboxentity.class].pc_entitytype",
+          "blueprint": "[modules:/zpfboxentity.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": 18.55489225046964
+                },
+                "position": {
+                  "x": 0.6666529774665833,
+                  "y": 0.5394780039787292,
+                  "z": 0.5599650144577026
+                }
+              }
+            },
+            "m_vGlobalSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 1.0,
+                "y": 0.8576480150222778,
+                "z": 2.133929967880249
+              }
+            },
+            "m_eType": {
+              "type": "EPathFinderBoxType",
+              "value": "PFBT_EXCLUDE_MESH_COLLISION"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "152541aed8b5034b"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a18175c00960522e",
+        {
+          "parent": "8c0ad456cd270eeb",
+          "name": "Violinist Playing",
+          "factory": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActBehavior": {
+              "type": "SEntityTemplateReference",
+              "value": "2e94c6e4f4bca57c"
+            },
+            "m_bIsPlaying": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fMinDuration": {
+              "type": "float32",
+              "value": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "bf3e50f0c518f1c5",
+        {
+          "parent": "8c0ad456cd270eeb",
+          "name": "Cellist Ready",
+          "factory": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/gamecore/actorlogic.template?/actstatecondition.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActBehavior": {
+              "type": "SEntityTemplateReference",
+              "value": "152541aed8b5034b"
+            },
+            "m_bIsPlaying": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fMinDuration": {
+              "type": "float32",
+              "value": 5.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c930cad045236da9",
+        {
+          "parent": "8c0ad456cd270eeb",
+          "name": "ValueBool_Delayed",
+          "factory": "[assembly:/_pro/design/logic/valuebool2.template?/valuebool_delayed.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool2.template?/valuebool_delayed.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_nDelayOnFalse": {
+              "type": "float32",
+              "value": 0.10000000149011612
+            },
+            "m_nDelayOnTrue": {
+              "type": "float32",
+              "value": 1.0
+            },
+            "m_rValueEntity": {
+              "type": "SEntityTemplateReference",
+              "value": "0c84707dd83828e6",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "03ca5ba6697ccb0b",
+        {
+          "parent": "fa3701d645f1b1a4",
+          "name": "Chair_Antique_Dinner_Basic_Italy_A_00_Piano",
+          "factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/chair_antique_dinner_basic_italy_a_00.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/chair_antique_dinner_basic_italy_a_00.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 5.000012956168007
+                },
+                "position": {
+                  "x": 45.087732656351186,
+                  "y": -31.260215757511695,
+                  "z": -6.0000229454040515
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "Wine_Crate_01": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fDiffusePower": {
+              "type": "float32",
+              "value": 0.25
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "46ebb46f1e47f1d2",
+        {
+          "parent": "fa3701d645f1b1a4",
+          "name": "Piano_A",
+          "factory": "[assembly:/_pro/environment/templates/props/furniture/piano_a.template?/piano_a.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/environment/templates/props/furniture/piano_a.template?/piano_a.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -180.0
+                },
+                "position": {
+                  "x": 0.5790179967880249,
+                  "y": -1.4549659490585327,
+                  "z": 0.0013070000568404794
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "954e481534c1001b"
+            },
+            "m_eRoomBehaviour": {
+              "type": "ZSpatialEntity.ERoomBehaviour",
+              "value": "ROOM_DYNAMIC"
+            }
+          },
+          "subsets": {
+            "Activatable_NormalGameplay, IEntity": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "feedbaad14000020",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "HFR delayed performance audio start",
+          "factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "Delay time (ms)": {
+              "type": "int32",
+              "value": 3000
+            }
+          },
+          "events": {
+            "Out": {
+              "SetTrue": [
+                "b800cccdcca6b9bc"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b530676546c5236d",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "Mendoza stage secondary volumetric music emitter",
+          "factory": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/volumetricaudioemitter.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": -90.0
+                },
+                "position": {
+                  "x": 43.303161479013816,
+                  "y": -28.635371052014307,
+                  "z": -5.0
+                }
+              }
+            },
+            "m_bForceActive": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fAttenuationScaling": {
+              "type": "float32",
+              "value": 1.0
+            },
+            "m_fObstructionAttenuation": {
+              "type": "float32",
+              "value": 0.0
+            },
+            "m_bEnablePositionProjection": {
+              "type": "bool",
+              "value": true
+            },
+            "m_fAttenuationSpreadDistance": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_fMasterVolume": {
+              "type": "float32",
+              "value": -6.0
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9c9163bf3b4af5f7",
+        {
+          "parent": "b530676546c5236d",
+          "name": "Left_Speaker_01",
+          "factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+          "blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -48.10843849659088
+                },
+                "position": {
+                  "x": -2,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            "m_vGlobalSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 1.3620200157165527,
+                "y": 1.352560043334961,
+                "z": 1.5855799913406372
+              }
+            },
+            "m_fVolumetricGain": {
+              "type": "float32",
+              "value": 0.0
+            },
+            "m_bUseRaycastObstruction": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "b530676546c5236d",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioVolumetricGeom": [
+              "b530676546c5236d"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "bde1b4c0896c9a6a",
+        {
+          "parent": "b530676546c5236d",
+          "name": "Middle_Speaker_01",
+          "factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+          "blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -62.265901019036264
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            "m_vGlobalSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 1.3620200157165527,
+                "y": 1.088129997253418,
+                "z": 1.112460017204285
+              }
+            },
+            "m_fVolumetricGain": {
+              "type": "float32",
+              "value": 0.0
+            },
+            "m_bUseRaycastObstruction": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "b530676546c5236d",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioVolumetricGeom": [
+              "b530676546c5236d"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e116948b2c243a30",
+        {
+          "parent": "b530676546c5236d",
+          "name": "Right_Speaker_01",
+          "factory": "[modules:/zaudiovolumetricgeombox.class].pc_entitytype",
+          "blueprint": "[modules:/zaudiovolumetricgeombox.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -116.92757398867145
+                },
+                "position": {
+                  "x": 2,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            "m_vGlobalSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 0.8409199714660645,
+                "y": 1.352560043334961,
+                "z": 1.112460017204285
+              }
+            },
+            "m_fVolumetricGain": {
+              "type": "float32",
+              "value": 0.0
+            },
+            "m_bUseRaycastObstruction": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "b530676546c5236d",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioVolumetricGeom": [
+              "b530676546c5236d"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f1f042247fb49df6",
+        {
+          "parent": "d695d551977bf4fd",
+          "name": "RTPC_Llama_Tangoband_Reverb",
+          "factory": "[modules:/zaudioglobalparamentity.class].pc_entitytype",
+          "blueprint": "[modules:/zaudioglobalparamentity.class].pc_entityblueprint",
+          "properties": {
+            "m_sName": {
+              "type": "ZString",
+              "value": "RTPC_Llama_Tangoband_Reverb"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a5deac195b879fb5",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_bIsEnabled",
+            "value": false
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "f97c071c67ed6c76",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_bIsEnabled",
+            "value": false
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6bf51c59890b053d",
+        {
+          "parent": "faa41ce6499baeb3",
+          "name": "HFR Mendoza - llama soundbank",
+          "factory": "[modules:/zsoundbankentity.class].pc_entitytype",
+          "blueprint": "[modules:/zsoundbankentity.class].pc_entityblueprint",
+          "properties": {
+            "m_pBankResource": {
+              "type": "ZRuntimeResourceID",
+              "value": {
+                "resource": "[assembly:/sound/wwise/exportedwwisedata/soundbanks/levelspecific/llama.wwisesoundbank].pc_wwisebank",
+                "flag": "5F"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
