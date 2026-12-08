@@ -1,0 +1,7 @@
+{
+  "008F021AFE07F793": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_simplesteps.entitytemplate].pc_entitytype",
+  "0046DA8BEB7FD9D0": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entitytype",
+  "00DBE9218D51BDF1": "[assembly:/_pro/scenes/missions/opulent/outfits_greentini.brick].pc_entitytype",
+  "005B2A6454B76874": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+  "00808A03B82188F7": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype"
+}

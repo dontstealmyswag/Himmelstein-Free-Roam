@@ -1,0 +1,2552 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "AddExternalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/outfits_fox.brick].pc_entitytype"
+    },
+    {
+      "AddExternalScene": "[assembly:/_pro/scenes/missions/hokkaido/outfits_bellini.brick].pc_entitytype"
+    },
+    {
+      "AddExternalScene": "[assembly:/_pro/scenes/missions/sheep/outfits_shamrock.brick].pc_entitytype"
+    },
+    {
+      "AddEntity": [
+        "1366bc809574bf20",
+        {
+          "parent": "aaa083045c7e126c",
+          "name": "HFR Wedding Dancers",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "8da6146b48c8873f",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 03 - CHAR_Edgy_Civilian_Raver_M_11",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "66af0f34b7978d61",
+        {
+          "parent": "8da6146b48c8873f",
+          "name": "CHAR_Edgy_Civilian_Raver_M_11",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -57.836109
+                },
+                "position": {
+                  "x": 40.608459,
+                  "y": -35.853951,
+                  "z": -6
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "7ca81742-5f27-43e9-82f6-0a20a7b09ef2"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "a383e616-6882-47c2-ac1d-c4085adfb4fb"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 18
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Conrad Berg"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9bde9167491575bd",
+        {
+          "parent": "8da6146b48c8873f",
+          "name": "Raving 5",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "56335028365edbd0"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "66af0f34b7978d61"
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "56335028365edbd0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "8683b07c7a7d2108",
+        {
+          "parent": "9bde9167491575bd",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "9bde9167491575bd",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "c3b27e054c87e57e"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c3b27e054c87e57e",
+        {
+          "parent": "9bde9167491575bd",
+          "name": "Random MR Rave Acts",
+          "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+          "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -57.836109
+                },
+                "position": {
+                  "x": 40.608459,
+                  "y": -35.853951,
+                  "z": -6
+                }
+              }
+            },
+            "m_nInterval": {
+              "type": "int32",
+              "value": 45000
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe"
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "56335028365edbd0",
+              "postInit": true
+            }
+          },
+          "inputCopying": {
+            "Start": {
+              "In": [
+                "354a4c7d3d5b88ad"
+              ]
+            }
+          },
+          "propertyAliases": {
+            "m_nInterval": [
+              {
+                "originalProperty": "m_nInterval",
+                "originalEntity": "4f4cf6868f46f239"
+              }
+            ],
+            "m_pActor": [
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "9e856c49c8eab0c7"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "a469c28a4881fab0"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "2dad3d79ab8e9af8"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "205047ca14da9ab0"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "b5e7d39acf2c3171"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2dad3d79ab8e9af8",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "Act_MR_Dance_Rave_HandPushDown",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "56335028365edbd0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "c3b27e054c87e57e",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9e856c49c8eab0c7",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "Act_MR_Dance_Rave_SideToSide",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "56335028365edbd0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "c3b27e054c87e57e",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "354a4c7d3d5b88ad",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "SignalRandomRoute_Void",
+          "factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+          "properties": {
+            "m_nMaxOutPinNum": {
+              "type": "int32",
+              "value": 5
+            },
+            "m_bShuffleOnEachLoop": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "events": {
+            "Out1": {
+              "Start": [
+                "9e856c49c8eab0c7"
+              ]
+            },
+            "Out2": {
+              "Start": [
+                "a469c28a4881fab0"
+              ]
+            },
+            "Out3": {
+              "Start": [
+                "205047ca14da9ab0"
+              ]
+            },
+            "Out4": {
+              "Start": [
+                "2dad3d79ab8e9af8"
+              ]
+            },
+            "Out5": {
+              "Start": [
+                "b5e7d39acf2c3171"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b5e7d39acf2c3171",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "Act_MR_Dance_Rave_Shoulders",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "56335028365edbd0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "c3b27e054c87e57e",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a469c28a4881fab0",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "Act_MR_Dance_Rave_ALittleBitHigh",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_alittlebithigh.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_alittlebithigh.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "56335028365edbd0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "c3b27e054c87e57e",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "961c1592984a0f83",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "TimerRandom",
+          "factory": "[assembly:/_pro/design/logic.template?/timerrandom.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerrandom.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_fMinTime": {
+              "type": "float32",
+              "value": 14.0
+            },
+            "m_fMaxTime": {
+              "type": "float32",
+              "value": 32.0
+            },
+            "m_rUpdateCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "5637ec28a6350d4d",
+              "postInit": true
+            }
+          },
+          "events": {
+            "TimeOut": {
+              "In": [
+                "354a4c7d3d5b88ad"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4f4cf6868f46f239",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "TimerConditional",
+          "factory": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_nInterval": {
+              "type": "int32",
+              "value": 45000
+            },
+            "m_pCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "5637ec28a6350d4d",
+              "postInit": true
+            }
+          },
+          "outputCopying": {
+            "TimeOut": {
+              "TimeOut": [
+                "c3b27e054c87e57e"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "205047ca14da9ab0",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "Act_MR_Dance_Rave_Pump",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_pump.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_pump.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "56335028365edbd0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "c3b27e054c87e57e",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "5637ec28a6350d4d",
+        {
+          "parent": "c3b27e054c87e57e",
+          "name": "ValueBool_Operation",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "9e856c49c8eab0c7",
+                "a469c28a4881fab0",
+                "2dad3d79ab8e9af8",
+                "205047ca14da9ab0",
+                "b5e7d39acf2c3171"
+              ]
+            },
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            }
+          },
+          "events": {
+            "OnTrue": {
+              "Start": [
+                "961c1592984a0f83"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "56335028365edbd0",
+        {
+          "parent": "9bde9167491575bd",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "66af0f34b7978d61"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ed0d4793d8dd5ebf",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 04 - CHAR_Edgy_Civilian_Raver_M_10",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9d61bfd09ef926a0",
+        {
+          "parent": "ed0d4793d8dd5ebf",
+          "name": "CHAR_Edgy_Civilian_Raver_M_10",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -67.819788
+                },
+                "position": {
+                  "x": 39.60173,
+                  "y": -38.761284,
+                  "z": -6
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "0ff60ff9-dfa6-4fa8-b684-53bd214e7e43"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "a383e616-6882-47c2-ac1d-c4085adfb4fb"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 9
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Ansgar Althaus"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "dc3604a2d81343c2",
+        {
+          "parent": "ed0d4793d8dd5ebf",
+          "name": "Raving 4",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "62e465c7c24a8dd5"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "9d61bfd09ef926a0"
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "62e465c7c24a8dd5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "1aaf2da742ac9108",
+        {
+          "parent": "dc3604a2d81343c2",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "dc3604a2d81343c2",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "a100fbc71e99907f"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "a100fbc71e99907f",
+        {
+          "parent": "dc3604a2d81343c2",
+          "name": "Random MR Rave Acts",
+          "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+          "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -67.819788
+                },
+                "position": {
+                  "x": 39.60173,
+                  "y": -38.761284,
+                  "z": -6
+                }
+              }
+            },
+            "m_nInterval": {
+              "type": "int32",
+              "value": 45000
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe"
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "62e465c7c24a8dd5",
+              "postInit": true
+            }
+          },
+          "inputCopying": {
+            "Start": {
+              "In": [
+                "084d743ec86f5244"
+              ]
+            }
+          },
+          "propertyAliases": {
+            "m_nInterval": [
+              {
+                "originalProperty": "m_nInterval",
+                "originalEntity": "9458e9e5b63aab0c"
+              }
+            ],
+            "m_pActor": [
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "deeaabdd0bac1b86"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "85d272ab94f3bc3c"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "ff4b709969133688"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "4b3a71c942517799"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "89c566d080e92758"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9458e9e5b63aab0c",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "TimerConditional",
+          "factory": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_nInterval": {
+              "type": "int32",
+              "value": 45000
+            },
+            "m_pCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "02e11da259db4760",
+              "postInit": true
+            }
+          },
+          "outputCopying": {
+            "TimeOut": {
+              "TimeOut": [
+                "a100fbc71e99907f"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ff4b709969133688",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "Act_MR_Dance_Rave_HandPushDown",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "62e465c7c24a8dd5",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "a100fbc71e99907f",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "084d743ec86f5244",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "SignalRandomRoute_Void",
+          "factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+          "properties": {
+            "m_nMaxOutPinNum": {
+              "type": "int32",
+              "value": 5
+            },
+            "m_bShuffleOnEachLoop": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "events": {
+            "Out1": {
+              "Start": [
+                "deeaabdd0bac1b86"
+              ]
+            },
+            "Out2": {
+              "Start": [
+                "85d272ab94f3bc3c"
+              ]
+            },
+            "Out3": {
+              "Start": [
+                "4b3a71c942517799"
+              ]
+            },
+            "Out4": {
+              "Start": [
+                "ff4b709969133688"
+              ]
+            },
+            "Out5": {
+              "Start": [
+                "89c566d080e92758"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4b3a71c942517799",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "Act_MR_Dance_Rave_Pump",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_pump.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_pump.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "62e465c7c24a8dd5",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "a100fbc71e99907f",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "02e11da259db4760",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "ValueBool_Operation",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "deeaabdd0bac1b86",
+                "85d272ab94f3bc3c",
+                "ff4b709969133688",
+                "4b3a71c942517799",
+                "89c566d080e92758"
+              ],
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnTrue": {
+              "Start": [
+                "96fb44558f7f632c"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "85d272ab94f3bc3c",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "Act_MR_Dance_Rave_ALittleBitHigh",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_alittlebithigh.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_alittlebithigh.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "62e465c7c24a8dd5",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "a100fbc71e99907f",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "96fb44558f7f632c",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "TimerRandom",
+          "factory": "[assembly:/_pro/design/logic.template?/timerrandom.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerrandom.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rUpdateCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "02e11da259db4760"
+            },
+            "m_fMinTime": {
+              "type": "float32",
+              "value": 14.0
+            },
+            "m_fMaxTime": {
+              "type": "float32",
+              "value": 32.0
+            }
+          },
+          "events": {
+            "TimeOut": {
+              "In": [
+                "084d743ec86f5244"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "89c566d080e92758",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "Act_MR_Dance_Rave_Shoulders",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "62e465c7c24a8dd5",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "a100fbc71e99907f",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "deeaabdd0bac1b86",
+        {
+          "parent": "a100fbc71e99907f",
+          "name": "Act_MR_Dance_Rave_SideToSide",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "62e465c7c24a8dd5",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "a100fbc71e99907f",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "62e465c7c24a8dd5",
+        {
+          "parent": "dc3604a2d81343c2",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "9d61bfd09ef926a0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b94b575edbc2a2eb",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 05 - CHAR_Edgy_Civilian_Raver_F_09",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "3c341c654478a754",
+        {
+          "parent": "b94b575edbc2a2eb",
+          "name": "CHAR_Edgy_Civilian_Raver_F_09",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -62.811774
+                },
+                "position": {
+                  "x": 36.78154,
+                  "y": -36.490456,
+                  "z": -6.000002
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "319797fe-265d-42f3-ad35-cc2042285242"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "c8cc7b65-a401-4da4-b336-dc339fbc1a9e"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 4
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Freya Kistner"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ab97da9a84f883b2",
+        {
+          "parent": "b94b575edbc2a2eb",
+          "name": "Raving 3",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "30f270c624964079"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "3c341c654478a754",
+              "postInit": true
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "30f270c624964079"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "30f270c624964079",
+        {
+          "parent": "ab97da9a84f883b2",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "3c341c654478a754",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "83ce88c313729fd2",
+        {
+          "parent": "ab97da9a84f883b2",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "ab97da9a84f883b2"
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "9dfba358bbee32dc"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9dfba358bbee32dc",
+        {
+          "parent": "ab97da9a84f883b2",
+          "name": "Random FR Rave acts",
+          "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+          "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -62.811774
+                },
+                "position": {
+                  "x": 36.78154,
+                  "y": -36.490456,
+                  "z": -6.000002
+                }
+              }
+            },
+            "m_nInterval": {
+              "type": "int32",
+              "value": 45000
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe"
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "30f270c624964079",
+              "postInit": true
+            }
+          },
+          "inputCopying": {
+            "Start": {
+              "In": [
+                "e0cf984cded68356"
+              ]
+            }
+          },
+          "propertyAliases": {
+            "m_nInterval": [
+              {
+                "originalProperty": "m_nInterval",
+                "originalEntity": "f4381af0f8e2cde8"
+              }
+            ],
+            "m_pActor": [
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "d2a9f1df05a526f8"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "b4c7b2364f021c21"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "149e29b43a6ed38a"
+              },
+              {
+                "originalProperty": "m_pActor",
+                "originalEntity": "95e5932ac3bf48e4"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e6f57ec9974d7046",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "TimerRandom",
+          "factory": "[assembly:/_pro/design/logic.template?/timerrandom.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerrandom.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_fMinTime": {
+              "type": "float32",
+              "value": 14.0
+            },
+            "m_fMaxTime": {
+              "type": "float32",
+              "value": 32.0
+            },
+            "m_rUpdateCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "df309d409a0713b3",
+              "postInit": true
+            }
+          },
+          "events": {
+            "TimeOut": {
+              "In": [
+                "e0cf984cded68356"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f4381af0f8e2cde8",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "TimerConditional",
+          "factory": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic.template?/timerconditional.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_nInterval": {
+              "type": "int32",
+              "value": 45000
+            },
+            "m_pCondition": {
+              "type": "SEntityTemplateReference",
+              "value": "df309d409a0713b3",
+              "postInit": true
+            }
+          },
+          "outputCopying": {
+            "TimeOut": {
+              "TimeOut": [
+                "9dfba358bbee32dc"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d2a9f1df05a526f8",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "Act_FR_Dance_Rave_SelfDefence",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_selfdefence.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_selfdefence.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "30f270c624964079",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "9dfba358bbee32dc",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b4c7b2364f021c21",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "Act_FR_Dance_Rave_SimpleSteps",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_simplesteps.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_simplesteps.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "30f270c624964079",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "9dfba358bbee32dc",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "149e29b43a6ed38a",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "Act_FR_Dance_Rave_PushDown",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_pushdown.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_pushdown.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "30f270c624964079",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "9dfba358bbee32dc",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "df309d409a0713b3",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "ValueBool_Operation",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_eEvaluation": {
+              "type": "ZValueBool_Operation_Signal.EEvaluationType",
+              "value": "ANY"
+            },
+            "m_aValues": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "d2a9f1df05a526f8",
+                "95e5932ac3bf48e4",
+                "149e29b43a6ed38a",
+                "b4c7b2364f021c21"
+              ],
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnTrue": {
+              "Start": [
+                "e6f57ec9974d7046"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "95e5932ac3bf48e4",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "Act_FR_Dance_Rave_01",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_01.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_01.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "30f270c624964079",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "9dfba358bbee32dc",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e0cf984cded68356",
+        {
+          "parent": "9dfba358bbee32dc",
+          "name": "SignalRandomRoute_Void",
+          "factory": "[modules:/zsignalrandomrouteentity_void.class].pc_entitytype",
+          "blueprint": "[modules:/zsignalrandomrouteentity_void.class].pc_entityblueprint",
+          "properties": {
+            "m_nMaxOutPinNum": {
+              "type": "int32",
+              "value": 4
+            },
+            "m_bShuffleOnEachLoop": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "events": {
+            "Out1": {
+              "Start": [
+                "95e5932ac3bf48e4"
+              ]
+            },
+            "Out2": {
+              "Start": [
+                "149e29b43a6ed38a"
+              ]
+            },
+            "Out3": {
+              "Start": [
+                "b4c7b2364f021c21"
+              ]
+            },
+            "Out4": {
+              "Start": [
+                "d2a9f1df05a526f8"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6346daec8dcd2cd1",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 06 - CHAR_Edgy_Unique_IcelandicPartyGuy_M",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6929d002469f5580",
+        {
+          "parent": "6346daec8dcd2cd1",
+          "name": "CHAR_Edgy_Unique_IcelandicPartyGuy_M",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -44.970222
+                },
+                "position": {
+                  "x": 41.9,
+                  "y": -36.7,
+                  "z": -6
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "7566801e-95d3-416b-b461-ddf13b2d51f9"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "7364dacd-2202-4bb8-b14a-a351b285df29"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_nOutfitCharset": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Gestur"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "961f1a867d23c30b",
+        {
+          "parent": "6346daec8dcd2cd1",
+          "name": "Dancing MR",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "2ad7a3a576d4a1d0"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "6929d002469f5580",
+              "postInit": true
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "2ad7a3a576d4a1d0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "78e8727ad5c6efd8",
+        {
+          "parent": "961f1a867d23c30b",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "961f1a867d23c30b",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "83bd3712f2cabf08"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "2ad7a3a576d4a1d0",
+        {
+          "parent": "961f1a867d23c30b",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "6929d002469f5580",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "83bd3712f2cabf08",
+        {
+          "parent": "961f1a867d23c30b",
+          "name": "Act_MR_Dance_Rave_01",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_01.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_01.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -44.970222
+                },
+                "position": {
+                  "x": 41.9,
+                  "y": -36.7,
+                  "z": -6
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "2ad7a3a576d4a1d0",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "28845e634dd28e0a",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 07 - CHAR_ElusiveTarget_Bellini_Civilian_Patient_M_07",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ebf9797bd09b03ff",
+        {
+          "parent": "28845e634dd28e0a",
+          "name": "CHAR_ElusiveTarget_Bellini_Civilian_Patient_M_07",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -35.681085
+                },
+                "position": {
+                  "x": 38.47142,
+                  "y": -31.301781,
+                  "z": -6.000559
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "053226f5-79bc-4f02-8ea1-985715332bbc"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "5ac99495-ecd5-4d3e-9729-6eb52d15f393"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 2
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d2bea356396c790c",
+        {
+          "parent": "28845e634dd28e0a",
+          "name": "Watch screen 5",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "be538347b8b08f49"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "ebf9797bd09b03ff"
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "be538347b8b08f49"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "041ac79d06a4cb11",
+        {
+          "parent": "d2bea356396c790c",
+          "name": "Act_MR_Dance_Rave_HandPushDown",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -35.681085
+                },
+                "position": {
+                  "x": 38.47142,
+                  "y": -31.301781,
+                  "z": -6.000559
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "be538347b8b08f49",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d1f46a87a2a79733",
+        {
+          "parent": "d2bea356396c790c",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "d2bea356396c790c",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "041ac79d06a4cb11"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "be538347b8b08f49",
+        {
+          "parent": "d2bea356396c790c",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "ebf9797bd09b03ff"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "90544b6ce8cf663c",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 08 - CHAR_ElusiveTarget_Bellini_Crazy",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "cf5cda30e8b484e0",
+        {
+          "parent": "90544b6ce8cf663c",
+          "name": "CHAR_ElusiveTarget_Bellini_Crazy",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -29.800988
+                },
+                "position": {
+                  "x": 40.5,
+                  "y": -30.4,
+                  "z": -6
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "26906014-ed7c-4977-b294-a8e687dce6b4"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "440f0e8f-8b5c-4440-952f-1e31e6ad5584"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "03c2a9a9551469e4",
+        {
+          "parent": "90544b6ce8cf663c",
+          "name": "Dance rave",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "c00e7af97c145139"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "cf5cda30e8b484e0"
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "c00e7af97c145139"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "472a51c4befaec60",
+        {
+          "parent": "03c2a9a9551469e4",
+          "name": "Act_MR_Dance_Rave_Shoulders",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -29.800988
+                },
+                "position": {
+                  "x": 40.5,
+                  "y": -30.4,
+                  "z": -6
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "c00e7af97c145139",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c00e7af97c145139",
+        {
+          "parent": "03c2a9a9551469e4",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "cf5cda30e8b484e0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "bed865bfe2077094",
+        {
+          "parent": "03c2a9a9551469e4",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "03c2a9a9551469e4"
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "472a51c4befaec60"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "614d3c67debd6157",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 09 - CIVFEM08 2",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d74fa4b1cd055881",
+        {
+          "parent": "614d3c67debd6157",
+          "name": "CIVFEM08 2",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "611961ca-5dc2-42b8-813d-7a0f542e71e8"
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Sadie Spediacci"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "ed3d8b8d-cfa6-4caf-ba03-380b600feac7"
+            },
+            "m_fAttenuationScaling": {
+              "type": "float32",
+              "value": 1.5
+            },
+            "m_eRequiredVoiceVariation": {
+              "type": "EActorVoiceVariation",
+              "value": "eAVV_CIVFEM08"
+            },
+            "m_nOutfitCharset": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "7a9776b545560a20",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e10956aa957b0e9a",
+        {
+          "parent": "614d3c67debd6157",
+          "name": "Content Worker Dance content 2",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "e5133e1f8b819f27"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "e5133e1f8b819f27",
+        {
+          "parent": "e10956aa957b0e9a",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "d74fa4b1cd055881",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "334f3709a9277002",
+        {
+          "parent": "e10956aa957b0e9a",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "e10956aa957b0e9a"
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "7a9776b545560a20"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7a9776b545560a20",
+        {
+          "parent": "e10956aa957b0e9a",
+          "name": "Act_MR_Dance_Rave_01",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_01.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_01.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -8.264205
+                },
+                "position": {
+                  "x": 44.913498,
+                  "y": -31.126839,
+                  "z": -6
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "e5133e1f8b819f27",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7e3c5d5f0137daeb",
+        {
+          "parent": "1366bc809574bf20",
+          "name": "HFR Dancer 10 - Alberto Hunter",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "8be88fcaf9ceedd8",
+        {
+          "parent": "7e3c5d5f0137daeb",
+          "name": "Alberto Hunter",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "fcb86eec-2626-4172-acad-7fe057ac0dfd"
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Alberto Prince"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "6bfba9e5-c7ef-4dd0-a594-634b49ee0d22"
+            },
+            "m_fAttenuationScaling": {
+              "type": "float32",
+              "value": 1.5
+            },
+            "m_eRequiredVoiceVariation": {
+              "type": "EActorVoiceVariation",
+              "value": "eAVV_CIVMALEES02"
+            },
+            "m_nOutfitCharset": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 5
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "798738baa36b4004",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f019da56be54ff21",
+        {
+          "parent": "7e3c5d5f0137daeb",
+          "name": "Content Worker Dance content",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "60a43088c95ee440"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "1451d3ac1722c0e0",
+        {
+          "parent": "f019da56be54ff21",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "f019da56be54ff21",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "798738baa36b4004"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "798738baa36b4004",
+        {
+          "parent": "f019da56be54ff21",
+          "name": "Act_MR_Lambic_Dance",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l04_rat.template?/act_mr_lambic_dance.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l04_rat.template?/act_mr_lambic_dance.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -29.646269
+                },
+                "position": {
+                  "x": 42.68837,
+                  "y": -29.173332,
+                  "z": -6.000002
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "60a43088c95ee440",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "60a43088c95ee440",
+        {
+          "parent": "f019da56be54ff21",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "8be88fcaf9ceedd8"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

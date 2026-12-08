@@ -1,0 +1,52 @@
+[
+  {
+    "slot": 1,
+    "source_scene": "greentini reconstructed using Berlin actor and act",
+    "original_actor": "355cb1722ec963d7",
+    "donor_actor": "f211e3409b6a9139",
+    "new_actor": "741e043fcd392e99",
+    "new_drama": "b2baa392050750d9",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -28.040202
+      },
+      "position": {
+        "x": 42.367844,
+        "y": -31.356117,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_FR_Dance_Rave_SimpleSteps"
+    ],
+    "outfit": "7363c460-54fb-4871-b042-4ba249e4459c",
+    "variation": 0
+  },
+  {
+    "slot": 2,
+    "source_scene": "greentini reconstructed using Berlin actor and act",
+    "original_actor": "b0ad1f53761a9760",
+    "donor_actor": "14d09b3f969cb82d",
+    "new_actor": "d91d0d1739da09cc",
+    "new_drama": "f2d7e1853191a98d",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -33.134685
+      },
+      "position": {
+        "x": 42.915375,
+        "y": -33.670464,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_SideToSide"
+    ],
+    "outfit": "efc555a6-d423-445b-8fc6-e690e198ca36",
+    "variation": 0
+  }
+]
