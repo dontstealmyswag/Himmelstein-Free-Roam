@@ -1,0 +1,717 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "AddEntity": [
+        "95af6a67ab15407b",
+        {
+          "parent": "aaa083045c7e126c",
+          "name": "HFR Whittleton Jogger",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "cf00f5af39c13a9f",
+        {
+          "parent": "95af6a67ab15407b",
+          "name": "Jogger",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "cafb2bda-485c-4c11-9df0-c1e6971dbbbb"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "59d52e11-75a0-4185-8632-20009afdc6bb"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 4
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Amelia Garros"
+            },
+            "m_nOutfitCharset": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "b3ecd18abbc1fdfc",
+              "postInit": true
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "dc2551201eaa3f9e",
+        {
+          "parent": "cf00f5af39c13a9f",
+          "name": "Actor Conscious",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "8e513c4ff7c03e28",
+        {
+          "parent": "cf00f5af39c13a9f",
+          "name": "Actor alive",
+          "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_bValue": {
+              "type": "bool",
+              "value": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9bed91264b9733b4",
+        {
+          "parent": "cf00f5af39c13a9f",
+          "name": "VRI_Civ_Female_Jogger",
+          "factory": "[assembly:/_pro/design/actor/animvariation.template?/vri_civ_female_jogger.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/animvariation.template?/vri_civ_female_jogger.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActor": {
+              "type": "SEntityTemplateReference",
+              "value": "cf00f5af39c13a9f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7ee1c131c35b8df2",
+        {
+          "parent": "cf00f5af39c13a9f",
+          "name": "ActorDeath 2",
+          "factory": "[modules:/zactordeathentity.class].pc_entitytype",
+          "blueprint": "[modules:/zactordeathentity.class].pc_entityblueprint",
+          "properties": {
+            "m_rActor": {
+              "type": "SEntityTemplateReference",
+              "value": "cf00f5af39c13a9f"
+            }
+          },
+          "events": {
+            "OnDead": {
+              "SetFalse": [
+                "8e513c4ff7c03e28",
+                "dc2551201eaa3f9e"
+              ]
+            },
+            "OnPacified": {
+              "SetFalse": [
+                "dc2551201eaa3f9e"
+              ]
+            },
+            "OnAlive": {
+              "SetTrue": [
+                "dc2551201eaa3f9e",
+                "8e513c4ff7c03e28"
+              ],
+              "Set": [
+                "9bed91264b9733b4"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "3b3213fdea9ea337",
+        {
+          "parent": "95af6a67ab15407b",
+          "name": "Core loop",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "5b7ac243ec891504",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger core",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_nBasePriority": {
+              "type": "int32",
+              "value": 10
+            },
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "c7a8bf7fdffbe03f"
+              ],
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c7a8bf7fdffbe03f",
+        {
+          "parent": "5b7ac243ec891504",
+          "name": "Jogger",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "cf00f5af39c13a9f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "6bcf5c649009ae6f",
+        {
+          "parent": "5b7ac243ec891504",
+          "name": "DramaSituation2Proxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "5b7ac243ec891504"
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "9f1c5c62a73ece46"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b3ecd18abbc1fdfc",
+        {
+          "parent": "5b7ac243ec891504",
+          "name": "Jogger stop 01 - Act_FR_Stand_Sweating",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_sweating.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_sweating.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 90
+                },
+                "position": {
+                  "x": 13.5,
+                  "y": 0.5,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": 5.0
+            },
+            "m_bAlignPosition": {
+              "type": "bool",
+              "value": true
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "c7a8bf7fdffbe03f",
+              "postInit": true
+            },
+            "m_aApproachPath": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "1af9e9cd1bb6ab97"
+              ],
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnActTimeout": {
+              "Start": [
+                "9f1c5c62a73ece46"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "9f1c5c62a73ece46",
+        {
+          "parent": "5b7ac243ec891504",
+          "name": "Jogger stop 02 - Act_FR_Stand_Sweating_01",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_sweating.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_sweating.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 13.5,
+                  "y": 48.0,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": 5.0
+            },
+            "m_aApproachPath": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "7ff4634fcb7e7671",
+                "afd05d3be55e7efb",
+                "fc16926877083b2f"
+              ]
+            },
+            "m_bAlignPosition": {
+              "type": "bool",
+              "value": true
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "c7a8bf7fdffbe03f",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnActTimeout": {
+              "Start": [
+                "edf9cd6f3f19bbb7"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "edf9cd6f3f19bbb7",
+        {
+          "parent": "5b7ac243ec891504",
+          "name": "Jogger stop 03 - Act_FR_Stand_Sweating_02",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_sweating.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_sweating.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -90
+                },
+                "position": {
+                  "x": 37.5,
+                  "y": 48.0,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": 5.0
+            },
+            "m_bAlignPosition": {
+              "type": "bool",
+              "value": true
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "c7a8bf7fdffbe03f",
+              "postInit": true
+            },
+            "m_aApproachPath": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "01402f9c2fea0b15",
+                "b249274cf9a160ee"
+              ],
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnActTimeout": {
+              "Start": [
+                "53ed62c2711052c0"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "53ed62c2711052c0",
+        {
+          "parent": "5b7ac243ec891504",
+          "name": "Jogger stop 04 - Act_FR_Stand_Out_Off_Breath",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_out_off_breath.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s02_l04_skunk.template?/act_fr_stand_out_off_breath.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 180
+                },
+                "position": {
+                  "x": 37.5,
+                  "y": 0.5,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": 15.0
+            },
+            "m_aApproachPath": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "559be526f6cc354e"
+              ]
+            },
+            "m_bAlignPosition": {
+              "type": "bool",
+              "value": true
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "c7a8bf7fdffbe03f",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnActTimeout": {
+              "Start": [
+                "b3ecd18abbc1fdfc"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "1af9e9cd1bb6ab97",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 01.1",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 25.5,
+                  "y": 0.5,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "7ff4634fcb7e7671",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 02.1",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 13.5,
+                  "y": 12.4,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "afd05d3be55e7efb",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 02.2",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 13.5,
+                  "y": 25,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "fc16926877083b2f",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 02.3",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 13.5,
+                  "y": 37,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "01402f9c2fea0b15",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 03.1",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 21.5,
+                  "y": 48,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b249274cf9a160ee",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 03.2",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 29.5,
+                  "y": 48,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "559be526f6cc354e",
+        {
+          "parent": "3b3213fdea9ea337",
+          "name": "Jogger route 04.1",
+          "factory": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/support/markup.template?/approachpathpoint.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "position": {
+                  "x": 37.5,
+                  "y": 24.25,
+                  "z": -12.0
+                }
+              }
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
