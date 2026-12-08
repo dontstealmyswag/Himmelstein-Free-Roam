@@ -1,0 +1,399 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "AddExternalScene": "[assembly:/_pro/scenes/missions/opulent/outfits_greentini.brick].pc_entitytype"
+    },
+    {
+      "AddEntity": [
+        "51f23e3fadfce496",
+        {
+          "parent": "aaa083045c7e126c",
+          "name": "HFR Wedding Dancers - Greentini guests",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "992e112359ba789e",
+        {
+          "parent": "51f23e3fadfce496",
+          "name": "HFR Dancer 01 - reconstructed Greentini guest",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "741e043fcd392e99",
+        {
+          "parent": "992e112359ba789e",
+          "name": "CHAR_Opulent_Greentini_Civ_Guest_F_07 (reconstructed)",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -28.040202
+                },
+                "position": {
+                  "x": 42.367844,
+                  "y": -31.356117,
+                  "z": -6
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "9d630620-8593-4fc7-a3b5-b726370ebf3b"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "7363c460-54fb-4871-b042-4ba249e4459c"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Wedding Guest"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_nOutfitCharset": {
+              "type": "int32",
+              "value": 0
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "b2baa392050750d9",
+        {
+          "parent": "992e112359ba789e",
+          "name": "Dancing MR",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "c93cb0d09291bcf5"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "741e043fcd392e99",
+              "postInit": true
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "c93cb0d09291bcf5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "c93cb0d09291bcf5",
+        {
+          "parent": "b2baa392050750d9",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "741e043fcd392e99",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "47ee7750e77f8522",
+        {
+          "parent": "b2baa392050750d9",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "b2baa392050750d9",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "ebf4ae037a4839e2"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "ebf4ae037a4839e2",
+        {
+          "parent": "b2baa392050750d9",
+          "name": "Act_FR_Dance_Rave_SimpleSteps",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_simplesteps.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_simplesteps.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -28.040202
+                },
+                "position": {
+                  "x": 42.367844,
+                  "y": -31.356117,
+                  "z": -6
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "c93cb0d09291bcf5",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "332ce0f70dc4e09f",
+        {
+          "parent": "51f23e3fadfce496",
+          "name": "HFR Dancer 02 - reconstructed Greentini guest",
+          "factory": "[modules:/zentity.class].pc_entitytype",
+          "blueprint": "[modules:/zentity.class].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d91d0d1739da09cc",
+        {
+          "parent": "332ce0f70dc4e09f",
+          "name": "CHAR_Opulent_Greentini_Civ_Guest_M (reconstructed)",
+          "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -33.134685
+                },
+                "position": {
+                  "x": 42.915375,
+                  "y": -33.670464,
+                  "z": -6
+                }
+              }
+            },
+            "RepositoryId": {
+              "type": "ZGuid",
+              "value": "3ad2925d-9140-4c96-ba08-b7d716ab7961"
+            },
+            "m_OutfitRepositoryID": {
+              "type": "ZGuid",
+              "value": "efc555a6-d423-445b-8fc6-e690e198ca36"
+            },
+            "m_nOutfitVariation": {
+              "type": "int32",
+              "value": 0
+            },
+            "m_sActorName": {
+              "type": "ZString",
+              "value": "Wedding Guest"
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_nOutfitCharset": {
+              "type": "int32",
+              "value": 0
+            }
+          },
+          "subsets": {
+            "AudioEmitters": [
+              "fffffffffffffffe"
+            ],
+            "Replicable": [
+              "fffffffffffffffe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "f2d7e1853191a98d",
+        {
+          "parent": "332ce0f70dc4e09f",
+          "name": "Dancing MR",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_aRoles": {
+              "type": "TArray<SEntityTemplateReference>",
+              "value": [
+                "4f1cae612cd6b303"
+              ]
+            },
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "d91d0d1739da09cc",
+              "postInit": true
+            }
+          },
+          "propertyAliases": {
+            "m_rActorProvider": [
+              {
+                "originalProperty": "m_rActorProvider",
+                "originalEntity": "4f1cae612cd6b303"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "4f1cae612cd6b303",
+        {
+          "parent": "f2d7e1853191a98d",
+          "name": "Role",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rActorProvider": {
+              "type": "SEntityTemplateReference",
+              "value": "d91d0d1739da09cc",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "dd3c322ad48c02b6",
+        {
+          "parent": "f2d7e1853191a98d",
+          "name": "DramaSituationProxy",
+          "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_rOriginalDrama": {
+              "type": "SEntityTemplateReference",
+              "value": "f2d7e1853191a98d",
+              "postInit": true
+            }
+          },
+          "events": {
+            "OnStart": {
+              "Start": [
+                "366637019316eec6"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "366637019316eec6",
+        {
+          "parent": "f2d7e1853191a98d",
+          "name": "Act_MR_Dance_Rave_SideToSide",
+          "factory": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -33.134685
+                },
+                "position": {
+                  "x": 42.915375,
+                  "y": -33.670464,
+                  "z": -6
+                }
+              }
+            },
+            "m_pActor": {
+              "type": "SEntityTemplateReference",
+              "value": "4f1cae612cd6b303",
+              "postInit": true
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "fffffffffffffffe",
+              "postInit": true
+            },
+            "m_fActTimeout": {
+              "type": "float32",
+              "value": -1.0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
