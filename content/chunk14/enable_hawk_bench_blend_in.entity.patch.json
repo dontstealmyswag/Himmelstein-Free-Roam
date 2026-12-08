@@ -1,0 +1,475 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "d5d0f04bb75d80ca",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "d5d0f04bb75d80ca",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "d5d0f04bb75d80ca",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "d5d0f04bb75d80ca",
+        {
+          "AddSubset": [
+            "Replicable",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "1ec2ce81b907393f",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "1ec2ce81b907393f",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "1ec2ce81b907393f",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "1ec2ce81b907393f",
+        {
+          "AddSubset": [
+            "Replicable",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "222bbcd613c2c927",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "222bbcd613c2c927",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "222bbcd613c2c927",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "222bbcd613c2c927",
+        {
+          "AddSubset": [
+            "Replicable",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "222bbcd613c2c927",
+        {
+          "RemovePropertyByName": "m_eidParent"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "222bbcd613c2c927",
+        {
+          "AddProperty": [
+            "m_eidParent",
+            {
+              "type": "SEntityTemplateReference",
+              "value": "3ac25f2657314528",
+              "postInit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "efac1f5f33994803",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "efac1f5f33994803",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_italy_a_00.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "efac1f5f33994803",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "efac1f5f33994803",
+        {
+          "AddSubset": [
+            "Replicable",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a84f75b3e0e8cb06",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a84f75b3e0e8cb06",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a84f75b3e0e8cb06",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "7847e7365711ec21",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "7847e7365711ec21",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "7847e7365711ec21",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "959811a197f5a93d",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "959811a197f5a93d",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "959811a197f5a93d",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "959811a197f5a93d",
+        {
+          "RemovePropertyByName": "m_eidParent"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "959811a197f5a93d",
+        {
+          "AddProperty": [
+            "m_eidParent",
+            {
+              "type": "SEntityTemplateReference",
+              "value": "3ac25f2657314528",
+              "postInit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2649cefbf4d7b89e",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2649cefbf4d7b89e",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2649cefbf4d7b89e",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "ba1bb22af0764fe1",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "ba1bb22af0764fe1",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "ba1bb22af0764fe1",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "47be46047ace3332",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "47be46047ace3332",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "47be46047ace3332",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "bab31931f00e439d",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "bab31931f00e439d",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "bab31931f00e439d",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b34cda54a566ec01",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b34cda54a566ec01",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b34cda54a566ec01",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b370db6df2a14a1f",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b370db6df2a14a1f",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b370db6df2a14a1f",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "50ba16821dae062c",
+        {
+          "SetFactory": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entitytype"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "50ba16821dae062c",
+        {
+          "SetBlueprint": "[assembly:/_pro/_test/martinsa/setpieces_test.template?/llama_bench_modern_wood_a.entitytemplate].pc_entityblueprint"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "50ba16821dae062c",
+        {
+          "AddSubset": [
+            "AudioEmitters",
+            "fffffffffffffffe"
+          ]
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
