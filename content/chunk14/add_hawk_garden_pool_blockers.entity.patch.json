@@ -3134,7 +3134,7 @@
         "c1001e7640d05b89",
         {
           "parent": "64a61e6d7588c9c5",
-          "name": "HFR_GardenPool_Blocker_142",
+          "name": "HFR_GardenPool_Blocker_142_Section_01",
           "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
           "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
           "properties": {
@@ -3147,8 +3147,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": 6.576153993606567,
-                  "y": -5.514619827270508,
+                  "x": 7.0,
+                  "y": -5.51462,
                   "z": -13.449999809265137
                 }
               }
@@ -3160,8 +3160,61 @@
             "m_vBoxSize": {
               "type": "SVector3",
               "value": {
-                "x": 2.647692,
+                "x": 1.8,
                 "y": 12.77076,
+                "z": 2.5
+              }
+            },
+            "m_bCollideHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bCollideCamera": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "3ac25f2657314528",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "d0055b83c43f168d",
+        {
+          "parent": "64a61e6d7588c9c5",
+          "name": "HFR_GardenPool_Blocker_142_Section_02",
+          "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 5.801154,
+                  "y": -5.115,
+                  "z": -13.449999809265137
+                }
+              }
+            },
+            "m_bDisableNavmeshExport": {
+              "type": "bool",
+              "value": true
+            },
+            "m_vBoxSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 1.097692,
+                "y": 2.03,
                 "z": 2.5
               }
             },
@@ -3187,7 +3240,7 @@
         "70589ad344322e80",
         {
           "parent": "64a61e6d7588c9c5",
-          "name": "HFR_GardenPool_Blocker_143",
+          "name": "HFR_GardenPool_Blocker_143_Section_01",
           "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
           "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
           "properties": {
@@ -3200,8 +3253,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": -1.4435997009277344,
-                  "y": -20.55340003967285,
+                  "x": -1.4436,
+                  "y": -23.46,
                   "z": -13.449999809265137
                 }
               }
@@ -3214,7 +3267,60 @@
               "type": "SVector3",
               "value": {
                 "x": 18.687199,
-                "y": 8.6932,
+                "y": 2.88,
+                "z": 2.5
+              }
+            },
+            "m_bCollideHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bCollideCamera": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "3ac25f2657314528",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "5c8bccc8b674d13c",
+        {
+          "parent": "64a61e6d7588c9c5",
+          "name": "HFR_GardenPool_Blocker_143_Section_02",
+          "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 7.215,
+                  "y": -19.2134,
+                  "z": -13.449999809265137
+                }
+              }
+            },
+            "m_bDisableNavmeshExport": {
+              "type": "bool",
+              "value": true
+            },
+            "m_vBoxSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 1.37,
+                "y": 6.0132,
                 "z": 2.5
               }
             },
@@ -3253,8 +3359,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": -29.51,
-                  "y": -23.515,
+                  "x": -27.9436,
+                  "y": -26.925,
                   "z": -13.449999809265137
                 }
               }
@@ -3266,8 +3372,8 @@
             "m_vBoxSize": {
               "type": "SVector3",
               "value": {
-                "x": 8.34,
-                "y": 2.71,
+                "x": 11.6872,
+                "y": 1.95,
                 "z": 2.5
               }
             },
@@ -3306,8 +3412,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": -25.99,
-                  "y": -26.085,
+                  "x": -23.075,
+                  "y": -25.425,
                   "z": -13.449999809265137
                 }
               }
@@ -3319,8 +3425,8 @@
             "m_vBoxSize": {
               "type": "SVector3",
               "value": {
-                "x": 1.38,
-                "y": 2.53,
+                "x": 1.95,
+                "y": 1.35,
                 "z": 2.5
               }
             },
@@ -3359,8 +3465,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": -21.13,
-                  "y": -26.59,
+                  "x": -19.575,
+                  "y": -23.5052,
                   "z": -13.449999809265137
                 }
               }
@@ -3372,8 +3478,8 @@
             "m_vBoxSize": {
               "type": "SVector3",
               "value": {
-                "x": 11.1,
-                "y": 1.52,
+                "x": 8.95,
+                "y": 2.8896,
                 "z": 2.5
               }
             },
@@ -3505,7 +3611,7 @@
         "fae8e8b99d2443fe",
         {
           "parent": "64a61e6d7588c9c5",
-          "name": "HFR_GardenPool_Blocker_147",
+          "name": "HFR_GardenPool_Blocker_147_Section_01",
           "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
           "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
           "properties": {
@@ -3518,8 +3624,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": 13.000840187072754,
-                  "y": -36.932640075683594,
+                  "x": 13.00084,
+                  "y": -35.93264,
                   "z": -11.510950088500977
                 }
               }
@@ -3532,7 +3638,60 @@
               "type": "SVector3",
               "value": {
                 "x": 11.79832,
-                "y": 3.93472,
+                "y": 1.93472,
+                "z": 2.5
+              }
+            },
+            "m_bCollideHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bCollideCamera": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "3ac25f2657314528",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "032cad8949aa0e24",
+        {
+          "parent": "64a61e6d7588c9c5",
+          "name": "HFR_GardenPool_Blocker_147_Section_02",
+          "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": 9.04084,
+                  "y": -37.81,
+                  "z": -11.510950088500977
+                }
+              }
+            },
+            "m_bDisableNavmeshExport": {
+              "type": "bool",
+              "value": true
+            },
+            "m_vBoxSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 3.87832,
+                "y": 2.18,
                 "z": 2.5
               }
             },
@@ -3717,7 +3876,7 @@
         "f357114eea34c7ec",
         {
           "parent": "64a61e6d7588c9c5",
-          "name": "HFR_GardenPool_Blocker_151",
+          "name": "HFR_GardenPool_Blocker_151_Section_01",
           "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
           "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
           "properties": {
@@ -3730,8 +3889,8 @@
                   "z": -0.0
                 },
                 "position": {
-                  "x": -18.953100204467773,
-                  "y": -2.554539918899536,
+                  "x": -18.9531,
+                  "y": -4.94,
                   "z": -13.449999809265137
                 }
               }
@@ -3744,7 +3903,60 @@
               "type": "SVector3",
               "value": {
                 "x": 9.7062,
-                "y": 6.69092,
+                "y": 1.92,
+                "z": 2.5
+              }
+            },
+            "m_bCollideHitman": {
+              "type": "bool",
+              "value": true
+            },
+            "m_bCollideCamera": {
+              "type": "bool",
+              "value": false
+            },
+            "m_eidParent": {
+              "type": "SEntityTemplateReference",
+              "value": "3ac25f2657314528",
+              "postInit": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "AddEntity": [
+        "564162493c5cd232",
+        {
+          "parent": "64a61e6d7588c9c5",
+          "name": "HFR_GardenPool_Blocker_151_Section_02",
+          "factory": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entitytype",
+          "blueprint": "[assembly:/templates/physics/collisionvolumes.template?/collisionbox.entitytemplate].pc_entityblueprint",
+          "properties": {
+            "m_mTransform": {
+              "type": "SMatrix43",
+              "value": {
+                "rotation": {
+                  "x": -0.0,
+                  "y": 0.0,
+                  "z": -0.0
+                },
+                "position": {
+                  "x": -22.8781,
+                  "y": -1.69454,
+                  "z": -13.449999809265137
+                }
+              }
+            },
+            "m_bDisableNavmeshExport": {
+              "type": "bool",
+              "value": true
+            },
+            "m_vBoxSize": {
+              "type": "SVector3",
+              "value": {
+                "x": 1.8562,
+                "y": 4.97092,
                 "z": 2.5
               }
             },
