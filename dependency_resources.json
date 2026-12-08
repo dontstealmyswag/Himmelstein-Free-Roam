@@ -1,0 +1,18 @@
+{
+  "004CEB06B4A04105": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_01.entitytemplate].pc_entitytype",
+  "00FE1E2F60C7CC3E": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_pushdown.entitytemplate].pc_entitytype",
+  "000EC4439CF22663": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_selfdefence.entitytemplate].pc_entitytype",
+  "008F021AFE07F793": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_fr_dance_rave_simplesteps.entitytemplate].pc_entitytype",
+  "00925B1C9F15271B": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_01.entitytemplate].pc_entitytype",
+  "00E762A3EEC1E7F8": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_alittlebithigh.entitytemplate].pc_entitytype",
+  "006B3E851AE735B3": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_handpushdown.entitytemplate].pc_entitytype",
+  "004C6585BD803217": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_pump.entitytemplate].pc_entitytype",
+  "00A0662567EBD4C2": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_shoulders.entitytemplate].pc_entitytype",
+  "0046DA8BEB7FD9D0": "[assembly:/_pro/design/actor/world/levels/s03_l03_fox.template?/act_mr_dance_rave_sidetoside.entitytemplate].pc_entitytype",
+  "003B230334534305": "[assembly:/_pro/design/actor/world/levels/s03_l04_rat.template?/act_mr_lambic_dance.entitytemplate].pc_entitytype",
+  "00AAF7A62718DE49": "[assembly:/_pro/scenes/missions/edgy/mission_fox/outfits_fox.brick].pc_entitytype",
+  "00E7D38BAA295C16": "[assembly:/_pro/scenes/missions/hokkaido/outfits_bellini.brick].pc_entitytype",
+  "00E299247C3D6AFD": "[assembly:/_pro/scenes/missions/sheep/outfits_shamrock.brick].pc_entitytype",
+  "005B2A6454B76874": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+  "00808A03B82188F7": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype"
+}

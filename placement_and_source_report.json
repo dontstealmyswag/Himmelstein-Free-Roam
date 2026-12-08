@@ -1,0 +1,213 @@
+[
+  {
+    "slot": 3,
+    "source_scene": "fox",
+    "original_actor": "a4dc247aa57b0120",
+    "new_actor": "66af0f34b7978d61",
+    "original_drama": "0ed523432f79fa95",
+    "new_drama": "9bde9167491575bd",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -57.836109
+      },
+      "position": {
+        "x": 40.608459,
+        "y": -35.853951,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_HandPushDown",
+      "Act_MR_Dance_Rave_SideToSide",
+      "Act_MR_Dance_Rave_Shoulders",
+      "Act_MR_Dance_Rave_ALittleBitHigh",
+      "Act_MR_Dance_Rave_Pump"
+    ],
+    "outfit": "a383e616-6882-47c2-ac1d-c4085adfb4fb",
+    "variation": 18
+  },
+  {
+    "slot": 4,
+    "source_scene": "fox",
+    "original_actor": "4a36ec93c5379a7a",
+    "new_actor": "9d61bfd09ef926a0",
+    "original_drama": "0ef9fb879aebf984",
+    "new_drama": "dc3604a2d81343c2",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -67.819788
+      },
+      "position": {
+        "x": 39.60173,
+        "y": -38.761284,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_HandPushDown",
+      "Act_MR_Dance_Rave_Pump",
+      "Act_MR_Dance_Rave_ALittleBitHigh",
+      "Act_MR_Dance_Rave_Shoulders",
+      "Act_MR_Dance_Rave_SideToSide"
+    ],
+    "outfit": "a383e616-6882-47c2-ac1d-c4085adfb4fb",
+    "variation": 9
+  },
+  {
+    "slot": 5,
+    "source_scene": "fox",
+    "original_actor": "d2a517409eb1516f",
+    "new_actor": "3c341c654478a754",
+    "original_drama": "eb456ce639168fb6",
+    "new_drama": "ab97da9a84f883b2",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -62.811774
+      },
+      "position": {
+        "x": 36.78154,
+        "y": -36.490456,
+        "z": -6.000002
+      }
+    },
+    "actions": [
+      "Act_FR_Dance_Rave_SelfDefence",
+      "Act_FR_Dance_Rave_SimpleSteps",
+      "Act_FR_Dance_Rave_PushDown",
+      "Act_FR_Dance_Rave_01"
+    ],
+    "outfit": "c8cc7b65-a401-4da4-b336-dc339fbc1a9e",
+    "variation": 4
+  },
+  {
+    "slot": 6,
+    "source_scene": "fox",
+    "original_actor": "ca1a3da9ad7502dc",
+    "new_actor": "6929d002469f5580",
+    "original_drama": "05279e9d75679bec",
+    "new_drama": "961f1a867d23c30b",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -44.970222
+      },
+      "position": {
+        "x": 41.9,
+        "y": -36.7,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_01"
+    ],
+    "outfit": "7364dacd-2202-4bb8-b14a-a351b285df29",
+    "variation": 0
+  },
+  {
+    "slot": 7,
+    "source_scene": "bellini",
+    "original_actor": "131b6ac123bd1725",
+    "new_actor": "ebf9797bd09b03ff",
+    "original_drama": "19fd9ab81bf550be",
+    "new_drama": "d2bea356396c790c",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -35.681085
+      },
+      "position": {
+        "x": 38.47142,
+        "y": -31.301781,
+        "z": -6.000559
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_HandPushDown"
+    ],
+    "outfit": "5ac99495-ecd5-4d3e-9729-6eb52d15f393",
+    "variation": 2
+  },
+  {
+    "slot": 8,
+    "source_scene": "bellini",
+    "original_actor": "6d827c836f384d55",
+    "new_actor": "cf5cda30e8b484e0",
+    "original_drama": "6735a4f934f6f0bb",
+    "new_drama": "03c2a9a9551469e4",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -29.800988
+      },
+      "position": {
+        "x": 40.5,
+        "y": -30.4,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_Shoulders"
+    ],
+    "outfit": "440f0e8f-8b5c-4440-952f-1e31e6ad5584",
+    "variation": 0
+  },
+  {
+    "slot": 9,
+    "source_scene": "shamrock",
+    "original_actor": "443ffedf8000ca10",
+    "new_actor": "d74fa4b1cd055881",
+    "original_drama": "472b4b3ab45682a1",
+    "new_drama": "e10956aa957b0e9a",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -8.264205
+      },
+      "position": {
+        "x": 44.913498,
+        "y": -31.126839,
+        "z": -6
+      }
+    },
+    "actions": [
+      "Act_MR_Dance_Rave_01"
+    ],
+    "outfit": "ed3d8b8d-cfa6-4caf-ba03-380b600feac7",
+    "variation": 0
+  },
+  {
+    "slot": 10,
+    "source_scene": "shamrock",
+    "original_actor": "742b3e17ba79ba59",
+    "new_actor": "8be88fcaf9ceedd8",
+    "original_drama": "b0e924c8dacd5a4f",
+    "new_drama": "f019da56be54ff21",
+    "transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -29.646269
+      },
+      "position": {
+        "x": 42.68837,
+        "y": -29.173332,
+        "z": -6.000002
+      }
+    },
+    "actions": [
+      "Act_MR_Lambic_Dance"
+    ],
+    "outfit": "6bfba9e5-c7ef-4dd0-a594-634b49ee0d22",
+    "variation": 5
+  }
+]
