@@ -1,0 +1,55 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "eca113e9f62e76b3",
+        {
+          "RemovePropertyByName": "m_aValues"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "b09f3a58812204e5",
+        {
+          "RemovePropertyByName": "m_aValues"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "6a399007939d1714",
+        {
+          "RemovePropertyByName": "m_aValues"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "cfbc184416771ca5",
+        {
+          "RemovePropertyByName": "m_aValues"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "f200b7f943d1b078",
+        {
+          "RemovePropertyByName": "m_aValues"
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2fd6d3207c291def",
+        {
+          "RemovePropertyByName": "m_aValues"
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}
