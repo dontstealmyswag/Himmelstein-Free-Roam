@@ -1,0 +1,157 @@
+{
+  "tempHash": "00509CF8C1BBC557",
+  "tbluHash": "00F8274403D36DB8",
+  "patch": [
+    {
+      "SubEntityOperation": [
+        "5ab38185906b03c3",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fTimeOfDay",
+            "value": 8.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "048fbe700ff6d85a",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_mTransform",
+            "value": {
+              "rotation": {
+                "x": 5.474747758,
+                "y": 70.0,
+                "z": 35.0
+              },
+              "position": {
+                "x": 13.809510231018066,
+                "y": -51.00910949707031,
+                "z": -14.465459823608398
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "048fbe700ff6d85a",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_diffuseColor",
+            "value": "#ffe3c0"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "048fbe700ff6d85a",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 310.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "048fbe700ff6d85a",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_bUseStaticShadowMap",
+            "value": false
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c2bda740c1983f74",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_GlobalLightBackColor",
+            "value": "#b7d5f9"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c2bda740c1983f74",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fGlobalLightBackIntensity",
+            "value": 7.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c2bda740c1983f74",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_vGlobalLightDirection",
+            "value": {
+              "x": 0.8,
+              "y": -0.6,
+              "z": -0.35
+            }
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2413ef74ce5b997b",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fSunIntensityScale",
+            "value": 850.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2413ef74ce5b997b",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fInscatterIntensity",
+            "value": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "a189f57cafd2d6b2",
+        {
+          "SetPropertyValue": {
+            "property_name": "ConstantVector1D_07_Value",
+            "value": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c047006b5dd027c1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_vHDRAdaptationLuminanceMinMax",
+            "value": {
+              "x": 7.0,
+              "y": 24.0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "patchVersion": 6
+}

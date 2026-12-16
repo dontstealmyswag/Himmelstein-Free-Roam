@@ -6,7 +6,7 @@
   "authors": [
     "dontstealmyswag"
   ],
-  "frameworkVersion": "2.33.46",
+  "frameworkVersion": "2.33.47",
   "version": "0.2.0",
   "contentFolders": [
     "content"
@@ -234,6 +234,49 @@
     {
       "runtimeID": "00DBE9218D51BDF1",
       "toChunk": 14
+    }
+  ],
+  "options": [
+    {
+      "group": "Time of day",
+      "name": "Original (noon)",
+      "type": "select",
+      "tooltip": "Unmodified Himmelstein lighting; no time-of-day patch.",
+      "enabledByDefault": true
+    },
+    {
+      "group": "Time of day",
+      "name": "Morning (08:00)",
+      "type": "select",
+      "tooltip": "Lower, warmer morning sunlight and softer outdoor lighting.",
+      "contentFolders": [
+        "options/time-of-day/morning"
+      ]
+    },
+    {
+      "group": "Time of day",
+      "name": "Afternoon (16:00)",
+      "type": "select",
+      "tooltip": "Warmer late-afternoon light with shadows from the opposite side.",
+      "contentFolders": [
+        "options/time-of-day/afternoon"
+      ]
+    },
+    {
+      "group": "Time of day",
+      "name": "Night (23:00)",
+      "type": "select",
+      "tooltip": "Cool moonlight, dark sky and night exposure; experimental.",
+      "contentFolders": [
+        "options/time-of-day/night"
+      ],
+      "dependencies": [
+        {
+          "runtimeID": "00A01A2790FF4E7D",
+          "toChunk": 14,
+          "portFromChunk1": true
+        }
+      ]
     }
   ]
 }
