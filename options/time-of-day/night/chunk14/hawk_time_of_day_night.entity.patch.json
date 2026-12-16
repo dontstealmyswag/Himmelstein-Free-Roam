@@ -68,7 +68,7 @@
         {
           "SetPropertyValue": {
             "property_name": "m_fDiffusePower",
-            "value": 10.0
+            "value": 3.0
           }
         }
       ]
@@ -112,7 +112,7 @@
         {
           "SetPropertyValue": {
             "property_name": "m_fGlobalLightBackIntensity",
-            "value": 1.0
+            "value": 0.35
           }
         }
       ]
@@ -168,8 +168,8 @@
           "SetPropertyValue": {
             "property_name": "m_vHDRAdaptationLuminanceMinMax",
             "value": {
-              "x": 0.3,
-              "y": 3.0
+              "x": 2.0,
+              "y": 8.0
             }
           }
         }
@@ -181,7 +181,7 @@
         {
           "SetPropertyValue": {
             "property_name": "m_fHDRBloomScale",
-            "value": 0.65
+            "value": 0.35
           }
         }
       ]
@@ -193,6 +193,174 @@
           "SetPropertyValue": {
             "property_name": "m_eHDRGlareType",
             "value": "eFilterCrossScreenSpectral"
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c2bda740c1983f74",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fGlobalLightFrontIntensity",
+            "value": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c047006b5dd027c1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_vHDRAdaptationMiddleGrayMinMax",
+            "value": {
+              "x": 0.05,
+              "y": 0.12
+            }
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "c047006b5dd027c1",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fHDRBrightPassThreshold",
+            "value": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "0621420277f72a1d",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "167be173cd4d19ef",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "848b1ac2070e55ae",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "0abf6d58ad3415a5",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "ec7782e2869bc711",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "4a0a5f3a013c313a",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "2930d77c64402679",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "07fde25ad53852a7",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "4ce482a31082338d",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "ac6dd7a3f6e59a90",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "f2e3ac7ecb8066a2",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "SubEntityOperation": [
+        "af88eed32ae57ec2",
+        {
+          "SetPropertyValue": {
+            "property_name": "m_fDiffusePower",
+            "value": 0.5
           }
         }
       ]
